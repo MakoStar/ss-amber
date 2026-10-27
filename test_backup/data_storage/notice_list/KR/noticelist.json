@@ -1,0 +1,92 @@
+{
+    "list": [
+        {
+            "name": "activity",
+            "detail": [
+                {
+                    "id": "100108",
+                    "title": "신규 이벤트 스토리 및 업데이트 이벤트 안내",
+                    "content_url": "20260509/9061a9bface03208d25c2fcfecf0dc9d.html",
+                    "channel": [
+                        1,
+                        2,
+                        8
+                    ],
+                    "end_time": "1779807600",
+                    "sort": "12"
+                },
+                {
+                    "id": "100098",
+                    "title": "버전 업데이트 내용",
+                    "content_url": "20260416/5ea74aa44860c8d62feb25f5201f767a.html",
+                    "channel": [
+                        1,
+                        2,
+                        8
+                    ],
+                    "end_time": "1780036080",
+                    "sort": "11"
+                },
+                {
+                    "id": "100095",
+                    "title": "신규 기능 및 최적화 업데이트 미리 보기",
+                    "content_url": "20260411/73769143bfa9fac6d2f3f130d436395c.html",
+                    "channel": [
+                        1,
+                        2,
+                        8
+                    ],
+                    "end_time": "1779104304",
+                    "sort": "6"
+                },
+                {
+                    "id": "100024",
+                    "title": "요스타 결제 센터 안내",
+                    "content_url": "20251106/92600c2e4acd0a921a0040773e2219a9.html",
+                    "channel": [
+                        1,
+                        2,
+                        8
+                    ],
+                    "end_time": "1825034400",
+                    "sort": "1"
+                }
+            ]
+        },
+        {
+            "name": "system",
+            "detail": [
+                {
+                    "id": "100096",
+                    "title": "04/16 (목) 점검 및 업데이트 (*필수) 안내",
+                    "content_url": "20260415/fcccf24fe57eae21b8f42a4227c5365a.html",
+                    "channel": [
+                        1,
+                        2,
+                        8
+                    ],
+                    "end_time": "1778753137",
+                    "sort": "12"
+                },
+                {
+                    "id": "100025",
+                    "title": "계정 이용 관련 안내",
+                    "content_url": "20251107/31f3c3c8452356967d94a9bf1a5610a7.html",
+                    "channel": [
+                        1,
+                        2,
+                        8
+                    ],
+                    "end_time": "1825063130",
+                    "sort": "1"
+                }
+            ]
+        },
+        {
+            "name": "else_1"
+        },
+        {
+            "name": "else_2"
+        }
+    ]
+}

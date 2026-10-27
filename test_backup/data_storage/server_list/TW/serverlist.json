@@ -1,0 +1,41 @@
+{
+    "version": "126",
+    "agent": [
+        {
+            "name": "星塔旅人",
+            "addr": "https://nova.stargazer-games.com/agent-zone-1/",
+            "status": 1,
+            "zone": "1"
+        }
+    ],
+    "report_endpoint": "https://nova.stargazer-games.com/report/",
+    "rules": [
+        {
+            "platform": "Ios",
+            "channel": "Official",
+            "version": "1.9.0",
+            "op": "Lt",
+            "action": "Download",
+            "url": "https://apps.apple.com/tw/app/%E6%98%9F%E5%A1%94%E6%97%85%E4%BA%BA/id6738902933",
+            "enable": true
+        },
+        {
+            "platform": "Android",
+            "channel": "Official",
+            "version": "1.9.0",
+            "op": "Lt",
+            "action": "Download",
+            "url": "https://play.google.com/store/apps/details?id=com.Stargazer.StellaSora",
+            "enable": true
+        },
+        {
+            "platform": "PC",
+            "channel": "Official",
+            "version": "1.9.0",
+            "op": "Lt",
+            "action": "Download",
+            "url": "text://請在PC啟動器內點選更新按鈕完成版本更新",
+            "enable": true
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "version": "116",
+    "agent": [
+        {
+            "name": "星塔旅人",
+            "addr": "https://nova.yostar.cn/agent-zone-1/",
+            "status": 1,
+            "zone": "1"
+        }
+    ],
+    "report_endpoint": "https://nova.yostar.cn/report/",
+    "rules": [
+        {
+            "platform": "Android",
+            "channel": "Bilibili",
+            "version": "1.9.0",
+            "op": "Lt",
+            "action": "Download",
+            "url": "https://www.biligame.com/detail/?id=111603&spm_id_from=555.224.0.0&sourceFrom=1600820011",
+            "enable": true
+        },
+        {
+            "platform": "Ios",
+            "channel": "ALL",
+            "version": "1.9.0",
+            "op": "Lt",
+            "action": "Download",
+            "url": "https://apps.apple.com/cn/app/%E6%98%9F%E5%A1%94%E6%97%85%E4%BA%BA/id6738384520",
+            "enable": true
+        },
+        {
+            "platform": "PC",
+            "channel": "ALL",
+            "version": "1.9.0",
+            "op": "Lt",
+            "action": "Download",
+            "url": "https://stellasora.yostar.cn/news/1981",
+            "enable": true
+        },
+        {
+            "platform": "Android",
+            "channel": "Official",
+            "version": "1.9.0",
+            "op": "Lt",
+            "action": "Download",
+            "url": "https://nova-pkg.yostar.cn/pubplat/gpp/sdkpackage/prod/game_apk_v2/Official/3f056a0a4b954b5fa62fb2ecc7fed2b4/StellaSora.apk",
+            "enable": true
+        }
+    ]
+}

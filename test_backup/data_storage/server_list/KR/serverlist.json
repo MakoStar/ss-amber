@@ -1,0 +1,41 @@
+{
+    "version": "120",
+    "agent": [
+        {
+            "name": "스텔라 소라",
+            "addr": "https://nova.stellasora.kr/agent-zone-1/",
+            "status": 1,
+            "zone": "1"
+        }
+    ],
+    "report_endpoint": "https://nova.stellasora.kr/report/",
+    "rules": [
+        {
+            "platform": "Ios",
+            "channel": "Official",
+            "version": "1.9.0",
+            "op": "Lt",
+            "action": "Download",
+            "url": "https://apps.apple.com/kr/app/%EC%8A%A4%ED%85%94%EB%9D%BC%20%EC%86%8C%EB%9D%BC/id6738407268",
+            "enable": true
+        },
+        {
+            "platform": "Android",
+            "channel": "Official",
+            "version": "1.9.0",
+            "op": "Lt",
+            "action": "Download",
+            "url": "https://play.google.com/store/apps/details?id=com.YoStarKR.StellaSora",
+            "enable": true
+        },
+        {
+            "platform": "PC",
+            "channel": "Official",
+            "version": "1.9.0",
+            "op": "Lt",
+            "action": "Download",
+            "url": "https://game.naver.com/lounge/stellasora/board/detail/6968356",
+            "enable": true
+        }
+    ]
+}

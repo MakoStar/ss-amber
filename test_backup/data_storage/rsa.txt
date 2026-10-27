@@ -1,0 +1,55 @@
+MIICWwIBAAKBgQC42/lKqBKC5fApmSS/GYyQeozjfbxXEri1tNpQkd0fBuhHRd/trCs6ldummRu73dwEPbRXb3E/pv7TiNIs0QeddUTk9gPwATv3yDaNwU4IYA1iU7h0ZAYr12zX7hwu34BtPsMgF2OY+f8Aw9X/MMMU87Qb3ukifnzOxI//xm8NtwIDAQABAoGAaQ5yjZAY/RUqOKnU7VnavZ04Bm1FpQJ5wKJoU9Oho+lsBl1alpr68k+KRhLLZSf/ytU6cVpfNPp15cfjEh81QLq8B0kgjS16ufH6u5So15sdv/xe8xb9pcCZ9bArdVgTOIKNLZasHFInFRYaxmxpwic93+Lnxuxydh76BZGLsZECQQDeNXmBL+YZgh8UfrFMgQsp+Vr6LNAMbgD38+OkGFbBTw6mAtM1lG7sHMj/V4ktYlcp3ovNil+NbTgMh2TjR9pZAkEA1Ph9bCCuk/ljYcMN2Imu0gGBEfIWP6f4oGr3ApXoTRfUrvDP1dE0qjrx6zE1B91vTtBWjX4QbIu9OkGU8d4GjwJAZxWBp5fT9DN0ParEj4wx5KgEN5kAbzO9CUpAacjMvmLxlbwrxWh1yN1VtXcjcUV00DyouJKf31kyrkVFXVbhCQJAUPHlUcyWLf3SrRyizZN/E6iosvZtSGKCWA5vtdbeRTbyik9S3zS1rKHcwwSf4E5kePMsgnjQq0Dteg/lGYzGtwJAaJy1gSZhAd16VXoxBqrSV3LVAI/IanM9z4eF+FLdpkFg8aCD0rORh430hmql2QjkRWAiNr27K7b7J4egs1os/Q==
+
+// Namespace: YoStar.SDK.Constans
+public class SDKConst // TypeDefIndex: 13936
+{
+	// Fields
+	[CompilerGenerated]
+	private static string <PLATFORM>k__BackingField; // 0x0
+	public const string SDK_VERSION_NAME = "1.14.4";
+	public const string NO_BREAKING_SPACE = " ";
+	public const string CUSTOMER_PRIVATE_KEY = "MIICWwIBAAKBgQC42/lKqBKC5fApmSS/GYyQeozjfbxXEri1tNpQkd0fBuhHRd/trCs6ldummRu73dwEPbRXb3E/pv7TiNIs0QeddUTk9gPwATv3yDaNwU4IYA1iU7h0ZAYr12zX7hwu34BtPsMgF2OY+f8Aw9X/MMMU87Qb3ukifnzOxI//xm8NtwIDAQABAoGAaQ5yjZAY/RUqOKnU7VnavZ04Bm1FpQJ5wKJoU9Oho+lsBl1alpr68k+KRhLLZSf/ytU6cVpfNPp15cfjEh81QLq8B0kgjS16ufH6u5So15sdv/xe8xb9pcCZ9bArdVgTOIKNLZasHFInFRYaxmxpwic93+Lnxuxydh76BZGLsZECQQDeNXmBL+YZgh8UfrFMgQsp+Vr6LNAMbgD38+OkGFbBTw6mAtM1lG7sHMj/V4ktYlcp3ovNil+NbTgMh2TjR9pZAkEA1Ph9bCCuk/ljYcMN2Imu0gGBEfIWP6f4oGr3ApXoTRfUrvDP1dE0qjrx6zE1B91vTtBWjX4QbIu9OkGU8d4GjwJAZxWBp5fT9DN0ParEj4wx5KgEN5kAbzO9CUpAacjMvmLxlbwrxWh1yN1VtXcjcUV00DyouJKf31kyrkVFXVbhCQJAUPHlUcyWLf3SrRyizZN/E6iosvZtSGKCWA5vtdbeRTbyik9S3zS1rKHcwwSf4E5kePMsgnjQq0Dteg/lGYzGtwJAaJy1gSZhAd16VXoxBqrSV3LVAI/IanM9z4eF+FLdpkFg8aCD0rORh430hmql2QjkRWAiNr27K7b7J4egs1os/Q==";
+	public const string PRIVATE_KEY = "MIICXQIBAAKBgQDBdHUbBS5ZEnYbmLzUagVUD+WnG3h7vtPIb6lxLsIONtE35JEIPY3Q6+Klv+mMAR2f8yoxp/OAD2QGwOhpMVT7HK8HyDN6W4mjx6D61/5k3FhHRfokFk4pyJWxCiccqO6tzMgbyqNB8W2vH9qryGdKKmjoeKfyhCKjfI5mI5QSrQIDAQABAoGBALUUrn0xV1X26ukgCjkGWKB8FOpb02Z5lEG9C60vKGQnuaUI5R0CiRmzgz7FKfZsIO/UrH04ibwoK+gKcEHu9GxL0+qjqoq1KgNRhy3nqSqk1EhPmLxfUaaCdGBBI5p4Bb8RAvtCwRABzkYobeZBQcOwSa/az0lpx4+IJu1wZAsdAkEA7RVtp6ia/QAOJWg2ikQpYDAWB7XtVb8Q/kpGodkLCDbJbxS9+6iXHpnjoGQicwR/AnIqWyp8liPC6agU4hoGowJBANDj4sQj+F8l24KjM04aTf0V+NCXr0rhjvKNm1GEIhz56iNxlq5OdMcsv9B88puwvDMN7pvjm/4O3Pgt6tVlJm8CQHa9L7EzoYQq3ergOcigALT7AF2WQSqbyfAB1UREBuFzRwmKMuhydFVQL4/p9tLyIoZgFVSZf9JWUM1jcCoZbM8CQBc+A/FG/0+26qGyfvblvl+2niS3e+2dA0bBstJzHUiUFhUzgkyKtjujIwSTonroQ0h6+F2oCadPCA8lLMfppUkCQQCAUYlW1Ys3DgUi+3gDZbhWqQajojfYU5PbhxhlZwc52TnwB+07yrrBu1yzzb0LbDWSrJUlNL2UZ438GGqrWJ0l";
+	public const string KEY_NICK_NAME = "nickname";
+	public const string SCENE_SEND_PHONE_EMAIL_LOGIN = "login";
+	public const string SCENE_SEND_PHONE_EMAIL_VERIFY = "verify";
+	public const string PAY_WECHAT = "wechat";
+	public const string PAY_ALIPAY = "alipay";
+	public const string PAY_ALIPAY_QR = "alipay_qrcode";
+	public const string PAY_WECHAT_QR = "wechat_qrcode";
+	public const string TYPE_MOBILE = "mobile";
+	public const string TYPE_ONEKEY = "onekey";
+	public const string TYPE_EMAIL = "email";
+	public const string TYPE_TAPTAP = "taptap";
+	public const string LOGIN_METHOD_QUICK = "quicklogin";
+	public const string LOGIN_METHOD_MOBILE = "phonecode";
+	public const string LOGIN_METHOD_TAPTAP = "taptap";
+	public const string TYPE_BILIBILI = "bilibili";
+	public const string USER_AGREEMENT = "user_agreement";
+	public const string PRIVACY_AGREEMENT = "privacy_agreement";
+	public const string CHILD_PRIVACY_AGREEMENT = "child_privacy_agreement";
+	public const string CHILD_THIRD_PRIVACY = "third_policy";
+	public const string DEVICE_ANNDROID = "android";
+	public const string DEVICE_IOS = "ios";
+	public const string DEVICE_PC = "pc";
+	public const string DEVICE_HUAWEI = "harmonyos";
+
+	// Properties
+	public static string PLATFORM { get; set; }
+
+	// Methods
+
+	[CompilerGenerated]
+	// RVA: 0x5D39760 Offset: 0x5D38760 VA: 0x185D39760
+	public static string get_PLATFORM() { }
+
+	[CompilerGenerated]
+	// RVA: 0x5D397B0 Offset: 0x5D387B0 VA: 0x185D397B0
+	public static void set_PLATFORM(string value) { }
+
+	// RVA: 0x712700 Offset: 0x711700 VA: 0x180712700
+	public void .ctor() { }
+
+	// RVA: 0x5D396F0 Offset: 0x5D386F0 VA: 0x185D396F0
+	private static void .cctor() { }
+}

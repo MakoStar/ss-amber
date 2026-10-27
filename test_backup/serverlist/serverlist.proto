@@ -1,0 +1,29 @@
+syntax = "proto3";
+package Pb;
+
+message ServerAgent {
+    string Name = 1;
+    string Path = 2;
+    int32 Port = 3;
+    string Extra = 4;
+}
+
+message Rule {
+    bool Enable = 1;      
+    int32 Platform = 2;   
+    string Channel = 3;   
+    string Version = 4;   
+    int32 Op = 5;         
+    int32 Action = 6;     
+    string Url = 7;       
+}
+
+message ServerListMeta {
+    int64 V = 1;                    
+    repeated ServerAgent Agents = 2; 
+    int32 M = 3;                    
+    string S = 4;                   
+    string N = 5;                   
+    string R = 6;                   
+    repeated Rule Rules = 7;        
+}

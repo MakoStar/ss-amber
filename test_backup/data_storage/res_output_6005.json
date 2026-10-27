@@ -1,0 +1,50 @@
+{
+    "Information": [
+        {
+            "Id": 5
+        },
+        {
+            "Id": 11144,
+            "AupMissTimes": 32,
+            "AMissTimes": 32,
+            "TotalTimes": 772,
+            "AupGuaranteeTimes": 8
+        },
+        {
+            "Id": 21144,
+            "AupMissTimes": 5,
+            "AMissTimes": 5,
+            "TotalTimes": 275,
+            "AupGuaranteeTimes": 3
+        },
+        {
+            "Id": 2,
+            "AMissTimes": 24,
+            "GachaTotalTimes": 178,
+            "TotalTimes": 178
+        },
+        {
+            "Id": 1,
+            "AMissTimes": 55,
+            "GachaTotalTimes": 436,
+            "TotalTimes": 436
+        },
+        {
+            "Id": 20145,
+            "AupMissTimes": 5,
+            "AMissTimes": 5,
+            "GachaTotalTimes": 33,
+            "TotalTimes": 275,
+            "AupGuaranteeTimes": 3
+        },
+        {
+            "Id": 10145,
+            "AupMissTimes": 32,
+            "AMissTimes": 32,
+            "ReveFirstTenReward": true,
+            "GachaTotalTimes": 115,
+            "TotalTimes": 772,
+            "AupGuaranteeTimes": 8
+        }
+    ]
+}

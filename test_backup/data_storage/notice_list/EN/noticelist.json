@@ -1,0 +1,83 @@
+{
+    "list": [
+        {
+            "name": "activity",
+            "detail": [
+                {
+                    "id": "100132",
+                    "title": "Version 1.10 Preview",
+                    "content_url": "20260509/adb94945f18b207213a7f492c596084f.html",
+                    "channel": [
+                        1,
+                        2,
+                        4,
+                        8
+                    ],
+                    "end_time": "1780343999",
+                    "sort": "1030"
+                },
+                {
+                    "id": "100131",
+                    "title": "Version 1.9 is Now Live!",
+                    "content_url": "20260508/e3236529cd439421647fa1e375abb8a8.html",
+                    "channel": [
+                        1,
+                        2,
+                        4,
+                        8
+                    ],
+                    "end_time": "1778727599",
+                    "sort": "1029"
+                },
+                {
+                    "id": "100124",
+                    "title": "Chitose Limited Recruitment Events",
+                    "content_url": "20260427/d3cd758187b59b9924c508eaea526dad.html",
+                    "channel": [
+                        1,
+                        2,
+                        4,
+                        8
+                    ],
+                    "end_time": "1779159599",
+                    "sort": "1027"
+                }
+            ]
+        },
+        {
+            "name": "system",
+            "detail": [
+                {
+                    "id": "100075",
+                    "title": "Official Merchandise Now Available!",
+                    "content_url": "20260128/fc0899184f2984659560e03422ad57fb.html",
+                    "channel": [
+                        1,
+                        2,
+                        4,
+                        8
+                    ],
+                    "sort": "2"
+                },
+                {
+                    "id": "100023",
+                    "title": "Yostar Top-Up Center Now Live!",
+                    "content_url": "20251106/f86b6d2b5befe0e9bfd8a5cc80daed1d.html",
+                    "channel": [
+                        1,
+                        2,
+                        4,
+                        8
+                    ],
+                    "sort": "1"
+                }
+            ]
+        },
+        {
+            "name": "else_1"
+        },
+        {
+            "name": "else_2"
+        }
+    ]
+}

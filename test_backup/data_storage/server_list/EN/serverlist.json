@@ -1,0 +1,41 @@
+{
+    "version": "115",
+    "agent": [
+        {
+            "name": "Stella Sora",
+            "addr": "https://nova.stellasora.global/agent-zone-1/",
+            "status": 1,
+            "zone": "1"
+        }
+    ],
+    "report_endpoint": "https://nova.stellasora.global/report/",
+    "rules": [
+        {
+            "platform": "Ios",
+            "channel": "Official",
+            "version": "1.9.0",
+            "op": "Lt",
+            "action": "Download",
+            "url": "https://apps.apple.com/app/stella-sora/id6738407069",
+            "enable": true
+        },
+        {
+            "platform": "Android",
+            "channel": "Official",
+            "version": "1.9.0",
+            "op": "Lt",
+            "action": "Download",
+            "url": "https://play.google.com/store/apps/details?id=com.YoStarEN.StellaSora",
+            "enable": true
+        },
+        {
+            "platform": "PC",
+            "channel": "Official",
+            "version": "1.9.0",
+            "op": "Lt",
+            "action": "Download",
+            "url": "text://A new update is now available. Please update to the latest version via the launcher.",
+            "enable": true
+        }
+    ]
+}

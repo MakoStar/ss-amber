@@ -1,0 +1,2 @@
+当前设备的唯一ID是: 9135xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx902d
+UnityEngine.Debug:Log (object)

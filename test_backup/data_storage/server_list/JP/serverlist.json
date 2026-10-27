@@ -1,0 +1,41 @@
+{
+    "version": "120",
+    "agent": [
+        {
+            "name": "ステラソラ",
+            "addr": "https://nova.stellasora.jp/agent-zone-1/",
+            "status": 1,
+            "zone": "1"
+        }
+    ],
+    "report_endpoint": "https://nova.stellasora.jp/report/",
+    "rules": [
+        {
+            "platform": "Ios",
+            "channel": "Official",
+            "version": "1.9.0",
+            "op": "Lt",
+            "action": "Download",
+            "url": "https://apps.apple.com/jp/app/%E3%82%B9%E3%83%86%E3%83%A9%E3%82%BD%E3%83%A9/id6657974534",
+            "enable": true
+        },
+        {
+            "platform": "Android",
+            "channel": "Official",
+            "version": "1.9.0",
+            "op": "Lt",
+            "action": "Download",
+            "url": "https://play.google.com/store/apps/details?id=com.YoStarJP.StellaSora",
+            "enable": true
+        },
+        {
+            "platform": "PC",
+            "channel": "Official",
+            "version": "1.9.0",
+            "op": "Lt",
+            "action": "Download",
+            "url": "https://stellasora.jp/news/1971",
+            "enable": true
+        }
+    ]
+}

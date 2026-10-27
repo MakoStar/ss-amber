@@ -1,0 +1,68 @@
+{
+    "list": [
+        {
+            "name": "activity",
+            "detail": [
+                {
+                    "id": "100092",
+                    "title": "『チトセ』                     ピックアップ開催",
+                    "content_url": "20260424/711c3d143a58c997983ffdb8ed7036b9.html",
+                    "channel": [
+                        1,
+                        2,
+                        8
+                    ],
+                    "end_time": "1779134340",
+                    "sort": "14"
+                },
+                {
+                    "id": "100093",
+                    "title": "ロスレコ                   　ピックアップ開催",
+                    "content_url": "20260424/8bdab3c63e1e549041e365a0561ba368.html",
+                    "channel": [
+                        1,
+                        2,
+                        8
+                    ],
+                    "end_time": "1779134340",
+                    "sort": "13"
+                }
+            ]
+        },
+        {
+            "name": "system",
+            "detail": [
+                {
+                    "id": "100096",
+                    "title": "メンテナンス　　　　(5/8 実施済み)",
+                    "content_url": "20260508/822c518960d1e864a9b7309426824e75.html",
+                    "channel": [
+                        1,
+                        2,
+                        8
+                    ],
+                    "end_time": "1778727600",
+                    "sort": "7"
+                },
+                {
+                    "id": "100095",
+                    "title": "メンテナンス　　　　(4/30 実施済み)",
+                    "content_url": "20260430/7a6d552dbf4f4c960ba1bf3f9253db05.html",
+                    "channel": [
+                        1,
+                        2,
+                        8
+                    ],
+                    "end_time": "1779134340",
+                    "sort": "6"
+                }
+            ]
+        },
+        {
+            "name": "else_1"
+        },
+        {
+            "name": "else_2"
+        }
+    ]
+}

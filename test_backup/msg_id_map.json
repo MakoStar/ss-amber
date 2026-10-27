@@ -1,0 +1,5456 @@
+{
+  "1": {
+    "value": "proto.IKEReq",
+    "name": "IKEReq",
+    "id": 1,
+    "key": "ike_req"
+  },
+  "2": {
+    "value": "proto.IKEResp",
+    "name": "IKEResp",
+    "id": 2,
+    "key": "ike_succeed_ack"
+  },
+  "3": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 3,
+    "key": "ike_failed_ack"
+  },
+  "4": {
+    "value": "proto.LoginReq",
+    "name": "LoginReq",
+    "id": 4,
+    "key": "player_login_req"
+  },
+  "5": {
+    "value": "proto.LoginResp",
+    "name": "LoginResp",
+    "id": 5,
+    "key": "player_login_succeed_ack"
+  },
+  "6": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6,
+    "key": "player_login_failed_ack"
+  },
+  "5115": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 5115,
+    "key": "mall_monthlyCard_list_failed_ack"
+  },
+  "1024": {
+    "value": "proto.PlayerWorldClassRewardReq",
+    "name": "PlayerWorldClassRewardReq",
+    "id": 1024,
+    "key": "player_world_class_reward_receive_req"
+  },
+  "1025": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 1025,
+    "key": "player_world_class_reward_receive_succeed_ack"
+  },
+  "1026": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1026,
+    "key": "player_world_class_reward_receive_failed_ack"
+  },
+  "1027": {
+    "value": "proto.PlayerSignatureEditReq",
+    "name": "PlayerSignatureEditReq",
+    "id": 1027,
+    "key": "player_signature_edit_req"
+  },
+  "1028": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1028,
+    "key": "player_signature_edit_succeed_ack"
+  },
+  "1029": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1029,
+    "key": "player_signature_edit_failed_ack"
+  },
+  "1030": {
+    "value": "proto.PlayerTitleEditReq",
+    "name": "PlayerTitleEditReq",
+    "id": 1030,
+    "key": "player_title_edit_req"
+  },
+  "1031": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1031,
+    "key": "player_title_edit_succeed_ack"
+  },
+  "1032": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1032,
+    "key": "player_title_edit_failed_ack"
+  },
+  "1033": {
+    "value": "proto.PlayerCharsShowReq",
+    "name": "PlayerCharsShowReq",
+    "id": 1033,
+    "key": "player_chars_show_req"
+  },
+  "1034": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1034,
+    "key": "player_chars_show_succeed_ack"
+  },
+  "1035": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1035,
+    "key": "player_chars_show_failed_ack"
+  },
+  "1036": {
+    "value": "proto.PlayerSkinShowReq",
+    "name": "PlayerSkinShowReq",
+    "id": 1036,
+    "key": "player_skin_show_req"
+  },
+  "1037": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1037,
+    "key": "player_skin_show_succeed_ack"
+  },
+  "-1": {
+    "value": "proto.SudoCommand",
+    "name": "SudoCommand",
+    "id": -1,
+    "key": "sudo_req"
+  },
+  "1039": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1039,
+    "key": "player_gender_edit_req"
+  },
+  "1040": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1040,
+    "key": "player_gender_edit_succeed_ack"
+  },
+  "1041": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1041,
+    "key": "player_gender_edit_failed_ack"
+  },
+  "1042": {
+    "value": "proto.PlayerSurveyReq",
+    "name": "PlayerSurveyReq",
+    "id": 1042,
+    "key": "player_survey_req"
+  },
+  "1043": {
+    "value": "proto.PlayerSurveyResp",
+    "name": "PlayerSurveyResp",
+    "id": 1043,
+    "key": "player_survey_succeed_ack"
+  },
+  "1044": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1044,
+    "key": "player_survey_failed_ack"
+  },
+  "1045": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1045,
+    "key": "player_exit_req"
+  },
+  "1046": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1046,
+    "key": "player_exit_succeed_ack"
+  },
+  "1047": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1047,
+    "key": "player_exit_failed_ack"
+  },
+  "1048": {
+    "value": "proto.PlayerHonorEditReq",
+    "name": "PlayerHonorEditReq",
+    "id": 1048,
+    "key": "player_honor_edit_req"
+  },
+  "1049": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1049,
+    "key": "player_honor_edit_succeed_ack"
+  },
+  "1050": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1050,
+    "key": "player_honor_edit_failed_ack"
+  },
+  "1051": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1051,
+    "key": "player_world_class_advance_req"
+  },
+  "1052": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 1052,
+    "key": "player_world_class_advance_succeed_ack"
+  },
+  "1053": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1053,
+    "key": "player_world_class_advance_failed_ack"
+  },
+  "1054": {
+    "value": "proto.I64",
+    "name": "I64",
+    "id": 1054,
+    "key": "player_music_set_req"
+  },
+  "1055": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1055,
+    "key": "player_music_set_succeed_ack"
+  },
+  "1056": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1056,
+    "key": "player_music_set_failed_ack"
+  },
+  "1057": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1057,
+    "key": "player_head_icon_info_req"
+  },
+  "1058": {
+    "value": "proto.PlayerHeadIconInfoResp",
+    "name": "PlayerHeadIconInfoResp",
+    "id": 1058,
+    "key": "player_head_icon_info_succeed_ack"
+  },
+  "1059": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1059,
+    "key": "player_head_icon_info_failed_ack"
+  },
+  "8222": {
+    "value": "proto.VampireSurvivorRewardSelectReq",
+    "name": "VampireSurvivorRewardSelectReq",
+    "id": 8222,
+    "key": "vampire_survivor_extra_reward_select_req"
+  },
+  "8223": {
+    "value": "proto.VampireSurvivorRewardSelectResp",
+    "name": "VampireSurvivorRewardSelectResp",
+    "id": 8223,
+    "key": "vampire_survivor_extra_reward_select_succeed_ack"
+  },
+  "7201": {
+    "value": "proto.TravelerDuelLevelApplyReq",
+    "name": "TravelerDuelLevelApplyReq",
+    "id": 7201,
+    "key": "traveler_duel_level_apply_req"
+  },
+  "7202": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 7202,
+    "key": "traveler_duel_level_apply_succeed_ack"
+  },
+  "7203": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7203,
+    "key": "traveler_duel_level_apply_failed_ack"
+  },
+  "7204": {
+    "value": "proto.TravelerDuelLevelSettleReq",
+    "name": "TravelerDuelLevelSettleReq",
+    "id": 7204,
+    "key": "traveler_duel_level_settle_req"
+  },
+  "7205": {
+    "value": "proto.TravelerDuelLevelSettleResp",
+    "name": "TravelerDuelLevelSettleResp",
+    "id": 7205,
+    "key": "traveler_duel_level_settle_succeed_ack"
+  },
+  "7206": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7206,
+    "key": "traveler_duel_level_settle_failed_ack"
+  },
+  "7207": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 7207,
+    "key": "traveler_duel_info_req"
+  },
+  "7208": {
+    "value": "proto.TravelerDuelInfo",
+    "name": "TravelerDuelInfo",
+    "id": 7208,
+    "key": "traveler_duel_info_succeed_ack"
+  },
+  "7209": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7209,
+    "key": "traveler_duel_info_failed_ack"
+  },
+  "7210": {
+    "value": "proto.TravelerDuelQuestRewardReceiveReq",
+    "name": "TravelerDuelQuestRewardReceiveReq",
+    "id": 7210,
+    "key": "traveler_duel_quest_reward_receive_req"
+  },
+  "3119": {
+    "value": "proto.DiscStrengthenReq",
+    "name": "DiscStrengthenReq",
+    "id": 3119,
+    "key": "disc_strengthen_req"
+  },
+  "3120": {
+    "value": "proto.DiscStrengthenResp",
+    "name": "DiscStrengthenResp",
+    "id": 3120,
+    "key": "disc_strengthen_succeed_ack"
+  },
+  "3121": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 3121,
+    "key": "disc_strengthen_failed_ack"
+  },
+  "3122": {
+    "value": "proto.DiscPromoteReq",
+    "name": "DiscPromoteReq",
+    "id": 3122,
+    "key": "disc_promote_req"
+  },
+  "3123": {
+    "value": "proto.DiscPromoteResp",
+    "name": "DiscPromoteResp",
+    "id": 3123,
+    "key": "disc_promote_succeed_ack"
+  },
+  "3124": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 3124,
+    "key": "disc_promote_failed_ack"
+  },
+  "3125": {
+    "value": "proto.DiscLimitBreakReq",
+    "name": "DiscLimitBreakReq",
+    "id": 3125,
+    "key": "disc_limit_break_req"
+  },
+  "3126": {
+    "value": "proto.DiscLimitBreakResp",
+    "name": "DiscLimitBreakResp",
+    "id": 3126,
+    "key": "disc_limit_break_succeed_ack"
+  },
+  "3127": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 3127,
+    "key": "disc_limit_break_failed_ack"
+  },
+  "3128": {
+    "value": "proto.DiscReadRewardReceiveReq",
+    "name": "DiscReadRewardReceiveReq",
+    "id": 3128,
+    "key": "disc_read_reward_receive_req"
+  },
+  "3129": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 3129,
+    "key": "disc_read_reward_receive_succeed_ack"
+  },
+  "3130": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 3130,
+    "key": "disc_read_reward_receive_failed_ack"
+  },
+  "3131": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 3131,
+    "key": "disc_all_limit_break_req"
+  },
+  "3132": {
+    "value": "proto.DiscAllLimitBreakResp",
+    "name": "DiscAllLimitBreakResp",
+    "id": 3132,
+    "key": "disc_all_limit_break_succeed_ack"
+  },
+  "3133": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 3133,
+    "key": "disc_all_limit_break_failed_ack"
+  },
+  "6203": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6203,
+    "key": "joint_drill_apply_failed_ack"
+  },
+  "6204": {
+    "value": "proto.JointDrillContinueReq",
+    "name": "JointDrillContinueReq",
+    "id": 6204,
+    "key": "joint_drill_continue_req"
+  },
+  "6205": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 6205,
+    "key": "joint_drill_continue_succeed_ack"
+  },
+  "6206": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6206,
+    "key": "joint_drill_continue_failed_ack"
+  },
+  "6207": {
+    "value": "proto.JointDrillSyncReq",
+    "name": "JointDrillSyncReq",
+    "id": 6207,
+    "key": "joint_drill_sync_req"
+  },
+  "6208": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 6208,
+    "key": "joint_drill_sync_succeed_ack"
+  },
+  "6209": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6209,
+    "key": "joint_drill_sync_failed_ack"
+  },
+  "6210": {
+    "value": "proto.JointDrillGiveUpReq",
+    "name": "JointDrillGiveUpReq",
+    "id": 6210,
+    "key": "joint_drill_give_up_req"
+  },
+  "6211": {
+    "value": "proto.JointDrillSettle",
+    "name": "JointDrillSettle",
+    "id": 6211,
+    "key": "joint_drill_give_up_succeed_ack"
+  },
+  "6212": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6212,
+    "key": "joint_drill_give_up_failed_ack"
+  },
+  "6213": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 6213,
+    "key": "joint_drill_retreat_req"
+  },
+  "6214": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 6214,
+    "key": "joint_drill_retreat_succeed_ack"
+  },
+  "6215": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6215,
+    "key": "joint_drill_retreat_failed_ack"
+  },
+  "6216": {
+    "value": "proto.JointDrillSettleReq",
+    "name": "JointDrillSettleReq",
+    "id": 6216,
+    "key": "joint_drill_settle_req"
+  },
+  "6217": {
+    "value": "proto.JointDrillSettle",
+    "name": "JointDrillSettle",
+    "id": 6217,
+    "key": "joint_drill_settle_succeed_ack"
+  },
+  "6218": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6218,
+    "key": "joint_drill_settle_failed_ack"
+  },
+  "6219": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 6219,
+    "key": "joint_drill_game_over_req"
+  },
+  "6220": {
+    "value": "proto.JointDrillSettle",
+    "name": "JointDrillSettle",
+    "id": 6220,
+    "key": "joint_drill_game_over_succeed_ack"
+  },
+  "6221": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6221,
+    "key": "joint_drill_game_over_failed_ack"
+  },
+  "6222": {
+    "value": "proto.JointDrillSweepReq",
+    "name": "JointDrillSweepReq",
+    "id": 6222,
+    "key": "joint_drill_sweep_req"
+  },
+  "6223": {
+    "value": "proto.JointDrillSweepResp",
+    "name": "JointDrillSweepResp",
+    "id": 6223,
+    "key": "joint_drill_sweep_succeed_ack"
+  },
+  "6224": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6224,
+    "key": "joint_drill_sweep_failed_ack"
+  },
+  "6225": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 6225,
+    "key": "joint_drill_rank_req"
+  },
+  "6226": {
+    "value": "proto.JointDrillRankInfo",
+    "name": "JointDrillRankInfo",
+    "id": 6226,
+    "key": "joint_drill_rank_succeed_ack"
+  },
+  "6227": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6227,
+    "key": "joint_drill_rank_failed_ack"
+  },
+  "6228": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 6228,
+    "key": "joint_drill_quest_reward_receive_req"
+  },
+  "1114": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 1114,
+    "key": "daily_shop_reward_receive_succeed_ack"
+  },
+  "1115": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1115,
+    "key": "daily_shop_reward_receive_failed_ack"
+  },
+  "1116": {
+    "value": "proto.ItemGrowthReq",
+    "name": "ItemGrowthReq",
+    "id": 1116,
+    "key": "item_quick_growth_req"
+  },
+  "1117": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 1117,
+    "key": "item_quick_growth_succeed_ack"
+  },
+  "1118": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1118,
+    "key": "item_quick_growth_failed_ack"
+  },
+  "1119": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1119,
+    "key": "daily_mall_reward_receive_req"
+  },
+  "1120": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 1120,
+    "key": "daily_mall_reward_receive_succeed_ack"
+  },
+  "1121": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1121,
+    "key": "daily_mall_reward_receive_failed_ack"
+  },
+  "9306": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9306,
+    "key": "talent_reset_failed_ack"
+  },
+  "9307": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 9307,
+    "key": "talent_node_reset_req"
+  },
+  "9308": {
+    "value": "proto.TalentNodeResetResp",
+    "name": "TalentNodeResetResp",
+    "id": 9308,
+    "key": "talent_node_reset_succeed_ack"
+  },
+  "9309": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9309,
+    "key": "talent_node_reset_failed_ack"
+  },
+  "9310": {
+    "value": "proto.TalentBackgroundSetReq",
+    "name": "TalentBackgroundSetReq",
+    "id": 9310,
+    "key": "talent_background_set_req"
+  },
+  "9311": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 9311,
+    "key": "talent_background_set_succeed_ack"
+  },
+  "9312": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9312,
+    "key": "talent_background_set_failed_ack"
+  },
+  "9313": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 9313,
+    "key": "talent_group_unlock_req"
+  },
+  "9314": {
+    "value": "proto.TalentGroupUnlockResp",
+    "name": "TalentGroupUnlockResp",
+    "id": 9314,
+    "key": "talent_group_unlock_succeed_ack"
+  },
+  "9315": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9315,
+    "key": "talent_group_unlock_failed_ack"
+  },
+  "4201": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 4201,
+    "key": "quest_tour_guide_reward_receive_req"
+  },
+  "4202": {
+    "value": "proto.TourGuideQuestRewardResp",
+    "name": "TourGuideQuestRewardResp",
+    "id": 4202,
+    "key": "quest_tour_guide_reward_receive_succeed_ack"
+  },
+  "4203": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4203,
+    "key": "quest_tour_guide_reward_receive_failed_ack"
+  },
+  "4204": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 4204,
+    "key": "quest_daily_reward_receive_req"
+  },
+  "4205": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 4205,
+    "key": "quest_daily_reward_receive_succeed_ack"
+  },
+  "4206": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4206,
+    "key": "quest_daily_reward_receive_failed_ack"
+  },
+  "4207": {
+    "value": "proto.DictRewardReq",
+    "name": "DictRewardReq",
+    "id": 4207,
+    "key": "dictionary_reward_receive_req"
+  },
+  "4208": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 4208,
+    "key": "dictionary_reward_receive_succeed_ack"
+  },
+  "4209": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4209,
+    "key": "dictionary_reward_receive_failed_ack"
+  },
+  "4210": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 4210,
+    "key": "quest_tower_reward_receive_req"
+  },
+  "4211": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 4211,
+    "key": "quest_tower_reward_receive_succeed_ack"
+  },
+  "4212": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4212,
+    "key": "quest_tower_reward_receive_failed_ack"
+  },
+  "4213": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4213,
+    "key": "quest_daily_active_reward_receive_req"
+  },
+  "4214": {
+    "value": "proto.QuestDailyActiveRewardReceiveResp",
+    "name": "QuestDailyActiveRewardReceiveResp",
+    "id": 4214,
+    "key": "quest_daily_active_reward_receive_succeed_ack"
+  },
+  "4215": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4215,
+    "key": "quest_daily_active_reward_receive_failed_ack"
+  },
+  "4216": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4216,
+    "key": "quest_tour_guide_group_reward_receive_req"
+  },
+  "4217": {
+    "value": "proto.TourGuideQuestGroupRewardResp",
+    "name": "TourGuideQuestGroupRewardResp",
+    "id": 4217,
+    "key": "quest_tour_guide_group_reward_receive_succeed_ack"
+  },
+  "4218": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4218,
+    "key": "quest_tour_guide_group_reward_receive_failed_ack"
+  },
+  "4219": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 4219,
+    "key": "quest_weekly_reward_receive_req"
+  },
+  "4220": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 4220,
+    "key": "quest_weekly_reward_receive_succeed_ack"
+  },
+  "4221": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4221,
+    "key": "quest_weekly_reward_receive_failed_ack"
+  },
+  "4222": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4222,
+    "key": "quest_weekly_active_reward_receive_req"
+  },
+  "4223": {
+    "value": "proto.QuestWeeklyActiveRewardReceiveResp",
+    "name": "QuestWeeklyActiveRewardReceiveResp",
+    "id": 4223,
+    "key": "quest_weekly_active_reward_receive_succeed_ack"
+  },
+  "4224": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4224,
+    "key": "quest_weekly_active_reward_receive_failed_ack"
+  },
+  "4225": {
+    "value": "proto.AssistQuestReceiveReq",
+    "name": "AssistQuestReceiveReq",
+    "id": 4225,
+    "key": "quest_assist_reward_receive_req"
+  },
+  "4226": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 4226,
+    "key": "quest_assist_reward_receive_succeed_ack"
+  },
+  "4227": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4227,
+    "key": "quest_assist_reward_receive_failed_ack"
+  },
+  "4228": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 4228,
+    "key": "quest_assist_group_reward_receive_req"
+  },
+  "4229": {
+    "value": "proto.AssistGroupRewardResp",
+    "name": "AssistGroupRewardResp",
+    "id": 4229,
+    "key": "quest_assist_group_reward_receive_succeed_ack"
+  },
+  "4230": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4230,
+    "key": "quest_assist_group_reward_receive_failed_ack"
+  },
+  "8323": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 8323,
+    "key": "activity_throw_gift_settle_succeed_ack"
+  },
+  "7301": {
+    "value": "proto.StoryApplyReq",
+    "name": "StoryApplyReq",
+    "id": 7301,
+    "key": "story_apply_req"
+  },
+  "7302": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 7302,
+    "key": "story_apply_succeed_ack"
+  },
+  "7303": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7303,
+    "key": "story_apply_failed_ack"
+  },
+  "7304": {
+    "value": "proto.StorySettleReq",
+    "name": "StorySettleReq",
+    "id": 7304,
+    "key": "story_settle_req"
+  },
+  "7305": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 7305,
+    "key": "story_settle_succeed_ack"
+  },
+  "7306": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7306,
+    "key": "story_settle_failed_ack"
+  },
+  "6301": {
+    "value": "proto.JointDrill2ApplyReq",
+    "name": "JointDrill2ApplyReq",
+    "id": 6301,
+    "key": "joint_drill_2_apply_req"
+  },
+  "6302": {
+    "value": "proto.JointDrill2ApplyResp",
+    "name": "JointDrill2ApplyResp",
+    "id": 6302,
+    "key": "joint_drill_2_apply_succeed_ack"
+  },
+  "6303": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6303,
+    "key": "joint_drill_2_apply_failed_ack"
+  },
+  "6304": {
+    "value": "proto.JointDrill2ContinueReq",
+    "name": "JointDrill2ContinueReq",
+    "id": 6304,
+    "key": "joint_drill_2_continue_req"
+  },
+  "6305": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 6305,
+    "key": "joint_drill_2_continue_succeed_ack"
+  },
+  "6306": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6306,
+    "key": "joint_drill_2_continue_failed_ack"
+  },
+  "6307": {
+    "value": "proto.JointDrill2SyncReq",
+    "name": "JointDrill2SyncReq",
+    "id": 6307,
+    "key": "joint_drill_2_sync_req"
+  },
+  "6308": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 6308,
+    "key": "joint_drill_2_sync_succeed_ack"
+  },
+  "6309": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6309,
+    "key": "joint_drill_2_sync_failed_ack"
+  },
+  "6310": {
+    "value": "proto.JointDrill2GiveUpReq",
+    "name": "JointDrill2GiveUpReq",
+    "id": 6310,
+    "key": "joint_drill_2_give_up_req"
+  },
+  "6311": {
+    "value": "proto.JointDrillSettle",
+    "name": "JointDrillSettle",
+    "id": 6311,
+    "key": "joint_drill_2_give_up_succeed_ack"
+  },
+  "6312": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6312,
+    "key": "joint_drill_2_give_up_failed_ack"
+  },
+  "6313": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 6313,
+    "key": "joint_drill_2_retreat_req"
+  },
+  "6314": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 6314,
+    "key": "joint_drill_2_retreat_succeed_ack"
+  },
+  "6315": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6315,
+    "key": "joint_drill_2_retreat_failed_ack"
+  },
+  "1201": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1201,
+    "key": "friend_list_get_req"
+  },
+  "1202": {
+    "value": "proto.FriendListGetResp",
+    "name": "FriendListGetResp",
+    "id": 1202,
+    "key": "friend_list_get_succeed_ack"
+  },
+  "1203": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1203,
+    "key": "friend_list_get_failed_ack"
+  },
+  "1204": {
+    "value": "proto.FriendUIdSearchReq",
+    "name": "FriendUIdSearchReq",
+    "id": 1204,
+    "key": "friend_uid_search_req"
+  },
+  "1205": {
+    "value": "proto.FriendUIdSearchResp",
+    "name": "FriendUIdSearchResp",
+    "id": 1205,
+    "key": "friend_uid_search_succeed_ack"
+  },
+  "1206": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1206,
+    "key": "friend_uid_search_failed_ack"
+  },
+  "1207": {
+    "value": "proto.FriendNameSearchReq",
+    "name": "FriendNameSearchReq",
+    "id": 1207,
+    "key": "friend_name_search_req"
+  },
+  "1208": {
+    "value": "proto.FriendNameSearchResp",
+    "name": "FriendNameSearchResp",
+    "id": 1208,
+    "key": "friend_name_search_succeed_ack"
+  },
+  "1209": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1209,
+    "key": "friend_name_search_failed_ack"
+  },
+  "1210": {
+    "value": "proto.FriendAddReq",
+    "name": "FriendAddReq",
+    "id": 1210,
+    "key": "friend_add_req"
+  },
+  "1211": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1211,
+    "key": "friend_add_succeed_ack"
+  },
+  "1212": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1212,
+    "key": "friend_add_failed_ack"
+  },
+  "1213": {
+    "value": "proto.FriendAddAgreeReq",
+    "name": "FriendAddAgreeReq",
+    "id": 1213,
+    "key": "friend_add_agree_req"
+  },
+  "1214": {
+    "value": "proto.FriendAddAgreeResp",
+    "name": "FriendAddAgreeResp",
+    "id": 1214,
+    "key": "friend_add_agree_succeed_ack"
+  },
+  "1215": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1215,
+    "key": "friend_add_agree_failed_ack"
+  },
+  "1216": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1216,
+    "key": "friend_all_agree_req"
+  },
+  "1217": {
+    "value": "proto.FriendAllAgreeResp",
+    "name": "FriendAllAgreeResp",
+    "id": 1217,
+    "key": "friend_all_agree_succeed_ack"
+  },
+  "-10051": {
+    "value": "proto.ActivityGDS",
+    "name": "ActivityGDS",
+    "id": -10051,
+    "key": "clear_all_activity_golden_spy_levels_notify"
+  },
+  "-10050": {
+    "value": "proto.Milkout",
+    "name": "Milkout",
+    "id": -10050,
+    "key": "clear_all_activity_breakout_levels_notify"
+  },
+  "-10049": {
+    "value": "proto.StorySetInfoResp",
+    "name": "StorySetInfoResp",
+    "id": -10049,
+    "key": "clear_story_set_notify"
+  },
+  "-10048": {
+    "value": "proto.ActivityStoryChapter",
+    "name": "ActivityStoryChapter",
+    "id": -10048,
+    "key": "unlock_activity_story_notify"
+  },
+  "-10047": {
+    "value": "proto.AssistAddBuildNotify",
+    "name": "AssistAddBuildNotify",
+    "id": -10047,
+    "key": "assist_add_build_notify"
+  },
+  "-10046": {
+    "value": "proto.GmClearAllActivityLevelsNotify",
+    "name": "GmClearAllActivityLevelsNotify",
+    "id": -10046,
+    "key": "clear_all_activity_levels_notify"
+  },
+  "-10045": {
+    "value": "proto.GmClearAllActivityAvgNotify",
+    "name": "GmClearAllActivityAvgNotify",
+    "id": -10045,
+    "key": "clear_all_activity_avg_notify"
+  },
+  "-10044": {
+    "value": "proto.CardInfo",
+    "name": "CardInfo",
+    "id": -10044,
+    "key": "vs_add_fate_card_notify"
+  },
+  "-10043": {
+    "value": "proto.GmImportCharGemsNotify",
+    "name": "GmImportCharGemsNotify",
+    "id": -10043,
+    "key": "char_gems_import_notify"
+  },
+  "-10042": {
+    "value": "proto.String",
+    "name": "String",
+    "id": -10042,
+    "key": "char_gems_export_notify"
+  },
+  "1228": {
+    "value": "proto.FriendReceiveEnergyReq",
+    "name": "FriendReceiveEnergyReq",
+    "id": 1228,
+    "key": "friend_receive_energy_req"
+  },
+  "-10040": {
+    "value": "proto.GmClearAllCharGemInstance",
+    "name": "GmClearAllCharGemInstance",
+    "id": -10040,
+    "key": "clear_all_char_gem_instance_notify"
+  },
+  "-10039": {
+    "value": "proto.NPCAffinityInfo",
+    "name": "NPCAffinityInfo",
+    "id": -10039,
+    "key": "change_npc_affinity_notify"
+  },
+  "-10038": {
+    "value": "proto.TowerChangeData",
+    "name": "TowerChangeData",
+    "id": -10038,
+    "key": "tower_change_sub_note_skill_notify"
+  },
+  "-10037": {
+    "value": "proto.Quests",
+    "name": "Quests",
+    "id": -10037,
+    "key": "world_class_quest_complete_notify"
+  },
+  "-10036": {
+    "value": "proto.ScoreBossInfo",
+    "name": "ScoreBossInfo",
+    "id": -10036,
+    "key": "score_boss_level_reset_notify"
+  },
+  "-10035": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": -10035,
+    "key": "score_boss_star_reward_reset_notify"
+  },
+  "4304": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 4304,
+    "key": "activity_task_group_reward_receive_req"
+  },
+  "4305": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 4305,
+    "key": "activity_task_group_reward_receive_succeed_ack"
+  },
+  "4306": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4306,
+    "key": "activity_task_group_reward_receive_failed_ack"
+  },
+  "-10031": {
+    "value": "proto.GmStory",
+    "name": "GmStory",
+    "id": -10031,
+    "key": "clear_all_story_notify"
+  },
+  "-10030": {
+    "value": "proto.GmStory",
+    "name": "GmStory",
+    "id": -10030,
+    "key": "story_complete_notify"
+  },
+  "-10029": {
+    "value": "proto.InfinityTowerLevelInfo",
+    "name": "InfinityTowerLevelInfo",
+    "id": -10029,
+    "key": "infinity_tower_skip_floor_notify"
+  },
+  "-10028": {
+    "value": "proto.GmAllInfinityTowerInfos",
+    "name": "GmAllInfinityTowerInfos",
+    "id": -10028,
+    "key": "infinity_tower_all_infos_notify"
+  },
+  "-10027": {
+    "value": "proto.GmClearAllEquipmentInstance",
+    "name": "GmClearAllEquipmentInstance",
+    "id": -10027,
+    "key": "clear_all_equipment_instance_notify"
+  },
+  "-10026": {
+    "value": "proto.StarTowerBuildInfo",
+    "name": "StarTowerBuildInfo",
+    "id": -10026,
+    "key": "st_import_build_notify"
+  },
+  "-10025": {
+    "value": "proto.String",
+    "name": "String",
+    "id": -10025,
+    "key": "st_export_build_notify"
+  },
+  "-10024": {
+    "value": "proto.StarTowerRoomCase",
+    "name": "StarTowerRoomCase",
+    "id": -10024,
+    "key": "st_add_new_case_notify"
+  },
+  "-10023": {
+    "value": "proto.STAddTeamExpNtf",
+    "name": "STAddTeamExpNtf",
+    "id": -10023,
+    "key": "st_add_team_exp_notify"
+  },
+  "-10022": {
+    "value": "proto.StarTowerInfo",
+    "name": "StarTowerInfo",
+    "id": -10022,
+    "key": "st_skip_floor_notify"
+  },
+  "-10021": {
+    "value": "proto.GmSTClearAllStarTower",
+    "name": "GmSTClearAllStarTower",
+    "id": -10021,
+    "key": "st_clear_all_star_tower_notify"
+  },
+  "-10020": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": -10020,
+    "key": "st_items_change_notify"
+  },
+  "-10019": {
+    "value": "proto.CharAffinity",
+    "name": "CharAffinity",
+    "id": -10019,
+    "key": "char_affinity_final_notify"
+  },
+  "-10018": {
+    "value": "proto.GmClearAllSkillInstance",
+    "name": "GmClearAllSkillInstance",
+    "id": -10018,
+    "key": "clear_all_skill_instance_notify"
+  },
+  "-10017": {
+    "value": "proto.Disc",
+    "name": "Disc",
+    "id": -10017,
+    "key": "disc_reset_notify"
+  },
+  "-10016": {
+    "value": "proto.GmClearAllTravelerDue",
+    "name": "GmClearAllTravelerDue",
+    "id": -10016,
+    "key": "clear_all_traveler_due_notify"
+  },
+  "-10015": {
+    "value": "proto.GmClearAllRegionBossLevel",
+    "name": "GmClearAllRegionBossLevel",
+    "id": -10015,
+    "key": "clear_all_region_boss_level_notify"
+  },
+  "-10014": {
+    "value": "proto.WeekBossLevels",
+    "name": "WeekBossLevels",
+    "id": -10014,
+    "key": "clear_all_week_boss_notify"
+  },
+  "-10013": {
+    "value": "proto.GmClearAllDailyInstance",
+    "name": "GmClearAllDailyInstance",
+    "id": -10013,
+    "key": "clear_all_daily_instance_notify"
+  },
+  "-10012": {
+    "value": "proto.AgentInfos",
+    "name": "AgentInfos",
+    "id": -10012,
+    "key": "refresh_agent_notify"
+  },
+  "-10011": {
+    "value": "proto.StarTowerSubNoteSkillInfo",
+    "name": "StarTowerSubNoteSkillInfo",
+    "id": -10011,
+    "key": "star_tower_sub_note_skill_info_notify"
+  },
+  "-10010": {
+    "value": "proto.VampireTalentDetailResp",
+    "name": "VampireTalentDetailResp",
+    "id": -10010,
+    "key": "vampire_survivor_talent_node_notify"
+  },
+  "-10009": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": -10009,
+    "key": "add_vampire_season_score_notify"
+  },
+  "-10008": {
+    "value": "proto.GmClearAllVampireSurvivor",
+    "name": "GmClearAllVampireSurvivor",
+    "id": -10008,
+    "key": "clear_all_vampire_survivor_notify"
+  },
+  "-10007": {
+    "value": "proto.RegionBossLevel",
+    "name": "RegionBossLevel",
+    "id": -10007,
+    "key": "region_boss_level_final_notify"
+  },
+  "-10006": {
+    "value": "proto.Chars",
+    "name": "Chars",
+    "id": -10006,
+    "key": "chars_final_notify"
+  },
+  "-10005": {
+    "value": "proto.GmWorldClass",
+    "name": "GmWorldClass",
+    "id": -10005,
+    "key": "world_class_number_notify"
+  },
+  "-10004": {
+    "value": "proto.Char",
+    "name": "Char",
+    "id": -10004,
+    "key": "char_change_notify"
+  },
+  "-10003": {
+    "value": "proto.Char",
+    "name": "Char",
+    "id": -10003,
+    "key": "char_reset_notify"
+  },
+  "7405": {
+    "value": "proto.SkillInstanceSettleResp",
+    "name": "SkillInstanceSettleResp",
+    "id": 7405,
+    "key": "skill_instance_settle_succeed_ack"
+  },
+  "-10001": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": -10001,
+    "key": "items_change_notify"
+  },
+  "7407": {
+    "value": "proto.SkillInstanceSweepReq",
+    "name": "SkillInstanceSweepReq",
+    "id": 7407,
+    "key": "skill_instance_sweep_req"
+  },
+  "7408": {
+    "value": "proto.SkillInstanceSweepResp",
+    "name": "SkillInstanceSweepResp",
+    "id": 7408,
+    "key": "skill_instance_sweep_succeed_ack"
+  },
+  "7409": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7409,
+    "key": "skill_instance_sweep_failed_ack"
+  },
+  "7410": {
+    "value": "proto.WeekBossApplyReq",
+    "name": "WeekBossApplyReq",
+    "id": 7410,
+    "key": "week_boss_apply_req"
+  },
+  "7411": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 7411,
+    "key": "week_boss_apply_succeed_ack"
+  },
+  "7412": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7412,
+    "key": "week_boss_apply_failed_ack"
+  },
+  "7413": {
+    "value": "proto.WeekBossSettleReq",
+    "name": "WeekBossSettleReq",
+    "id": 7413,
+    "key": "week_boss_settle_req"
+  },
+  "7414": {
+    "value": "proto.WeekBossLevelSettleResp",
+    "name": "WeekBossLevelSettleResp",
+    "id": 7414,
+    "key": "week_boss_settle_succeed_ack"
+  },
+  "7415": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7415,
+    "key": "week_boss_settle_failed_ack"
+  },
+  "2301": {
+    "value": "proto.CharUpgradeReq",
+    "name": "CharUpgradeReq",
+    "id": 2301,
+    "key": "char_upgrade_req"
+  },
+  "2302": {
+    "value": "proto.CharUpgradeResp",
+    "name": "CharUpgradeResp",
+    "id": 2302,
+    "key": "char_upgrade_succeed_ack"
+  },
+  "2303": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2303,
+    "key": "char_upgrade_failed_ack"
+  },
+  "2304": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 2304,
+    "key": "char_advance_req"
+  },
+  "2305": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 2305,
+    "key": "char_advance_succeed_ack"
+  },
+  "2306": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2306,
+    "key": "char_advance_failed_ack"
+  },
+  "2307": {
+    "value": "proto.CharSkillUpgradeReq",
+    "name": "CharSkillUpgradeReq",
+    "id": 2307,
+    "key": "char_skill_upgrade_req"
+  },
+  "2308": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 2308,
+    "key": "char_skill_upgrade_succeed_ack"
+  },
+  "2309": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2309,
+    "key": "char_skill_upgrade_failed_ack"
+  },
+  "2313": {
+    "value": "proto.CharAdvanceRewardReceiveReq",
+    "name": "CharAdvanceRewardReceiveReq",
+    "id": 2313,
+    "key": "char_advance_reward_receive_req"
+  },
+  "2314": {
+    "value": "proto.CharAdvanceRewardReceiveResp",
+    "name": "CharAdvanceRewardReceiveResp",
+    "id": 2314,
+    "key": "char_advance_reward_receive_succeed_ack"
+  },
+  "2315": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2315,
+    "key": "char_advance_reward_receive_failed_ack"
+  },
+  "2316": {
+    "value": "proto.CharSkinSetReq",
+    "name": "CharSkinSetReq",
+    "id": 2316,
+    "key": "char_skin_set_req"
+  },
+  "2317": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 2317,
+    "key": "char_skin_set_succeed_ack"
+  },
+  "2318": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2318,
+    "key": "char_skin_set_failed_ack"
+  },
+  "2322": {
+    "value": "proto.CharAffinityQuestRewardReceiveReq",
+    "name": "CharAffinityQuestRewardReceiveReq",
+    "id": 2322,
+    "key": "char_affinity_quest_reward_receive_req"
+  },
+  "2323": {
+    "value": "proto.CharAffinityQuestRewardReceiveResp",
+    "name": "CharAffinityQuestRewardReceiveResp",
+    "id": 2323,
+    "key": "char_affinity_quest_reward_receive_succeed_ack"
+  },
+  "1301": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1301,
+    "key": "tower_growth_detail_req"
+  },
+  "1302": {
+    "value": "proto.TowerGrowthDetailResp",
+    "name": "TowerGrowthDetailResp",
+    "id": 1302,
+    "key": "tower_growth_detail_succeed_ack"
+  },
+  "1303": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1303,
+    "key": "tower_growth_detail_failed_ack"
+  },
+  "1304": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 1304,
+    "key": "tower_growth_node_unlock_req"
+  },
+  "1305": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 1305,
+    "key": "tower_growth_node_unlock_succeed_ack"
+  },
+  "1306": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1306,
+    "key": "tower_growth_node_unlock_failed_ack"
+  },
+  "1307": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 1307,
+    "key": "tower_growth_group_node_unlock_req"
+  },
+  "1308": {
+    "value": "proto.TowerGrowthGroupNodeUnlockResp",
+    "name": "TowerGrowthGroupNodeUnlockResp",
+    "id": 1308,
+    "key": "tower_growth_group_node_unlock_succeed_ack"
+  },
+  "1309": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1309,
+    "key": "tower_growth_group_node_unlock_failed_ack"
+  },
+  "9501": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 9501,
+    "key": "activity_cg_read_req"
+  },
+  "9502": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 9502,
+    "key": "activity_cg_read_succeed_ack"
+  },
+  "9503": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9503,
+    "key": "activity_cg_read_failed_ack"
+  },
+  "4401": {
+    "value": "proto.AchievementRewardReq",
+    "name": "AchievementRewardReq",
+    "id": 4401,
+    "key": "achievement_reward_receive_req"
+  },
+  "4402": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 4402,
+    "key": "achievement_reward_receive_succeed_ack"
+  },
+  "4403": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4403,
+    "key": "achievement_reward_receive_failed_ack"
+  },
+  "4404": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4404,
+    "key": "achievement_info_req"
+  },
+  "4405": {
+    "value": "proto.Achievements",
+    "name": "Achievements",
+    "id": 4405,
+    "key": "achievement_info_succeed_ack"
+  },
+  "4406": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4406,
+    "key": "achievement_info_failed_ack"
+  },
+  "7501": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 7501,
+    "key": "tutorial_level_settle_req"
+  },
+  "7502": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 7502,
+    "key": "tutorial_level_settle_succeed_ack"
+  },
+  "7503": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7503,
+    "key": "tutorial_level_settle_failed_ack"
+  },
+  "7504": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 7504,
+    "key": "tutorial_level_reward_receive_req"
+  },
+  "7505": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 7505,
+    "key": "tutorial_level_reward_receive_succeed_ack"
+  },
+  "7506": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7506,
+    "key": "tutorial_level_reward_receive_failed_ack"
+  },
+  "2401": {
+    "value": "proto.CharDatingLandmarkSelectReq",
+    "name": "CharDatingLandmarkSelectReq",
+    "id": 2401,
+    "key": "char_dating_landmark_select_req"
+  },
+  "2402": {
+    "value": "proto.CharDatingLandmarkSelectResp",
+    "name": "CharDatingLandmarkSelectResp",
+    "id": 2402,
+    "key": "char_dating_landmark_select_succeed_ack"
+  },
+  "2403": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2403,
+    "key": "char_dating_landmark_select_failed_ack"
+  },
+  "2404": {
+    "value": "proto.CharDatingGiftSendReq",
+    "name": "CharDatingGiftSendReq",
+    "id": 2404,
+    "key": "char_dating_gift_send_req"
+  },
+  "2405": {
+    "value": "proto.CharDatingGiftSendResp",
+    "name": "CharDatingGiftSendResp",
+    "id": 2405,
+    "key": "char_dating_gift_send_succeed_ack"
+  },
+  "2406": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2406,
+    "key": "char_dating_gift_send_failed_ack"
+  },
+  "2407": {
+    "value": "proto.CharDatingEventRewardReceiveReq",
+    "name": "CharDatingEventRewardReceiveReq",
+    "id": 2407,
+    "key": "char_dating_event_reward_receive_req"
+  },
+  "2408": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 2408,
+    "key": "char_dating_event_reward_receive_succeed_ack"
+  },
+  "2409": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2409,
+    "key": "char_dating_event_reward_receive_failed_ack"
+  },
+  "2410": {
+    "value": "proto.CharArchiveRewardReceiveReq",
+    "name": "CharArchiveRewardReceiveReq",
+    "id": 2410,
+    "key": "char_archive_reward_receive_req"
+  },
+  "2411": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 2411,
+    "key": "char_archive_reward_receive_succeed_ack"
+  },
+  "2412": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2412,
+    "key": "char_archive_reward_receive_failed_ack"
+  },
+  "2413": {
+    "value": "proto.CharDatingBranchASelectReq",
+    "name": "CharDatingBranchASelectReq",
+    "id": 2413,
+    "key": "char_dating_branch_a_select_req"
+  },
+  "2414": {
+    "value": "proto.CharDatingBranchASelectResp",
+    "name": "CharDatingBranchASelectResp",
+    "id": 2414,
+    "key": "char_dating_branch_a_select_succeed_ack"
+  },
+  "2415": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2415,
+    "key": "char_dating_branch_a_select_failed_ack"
+  },
+  "2416": {
+    "value": "proto.CharDatingBranchBSelectReq",
+    "name": "CharDatingBranchBSelectReq",
+    "id": 2416,
+    "key": "char_dating_branch_b_select_req"
+  },
+  "2417": {
+    "value": "proto.CharDatingBranchBSelectResp",
+    "name": "CharDatingBranchBSelectResp",
+    "id": 2417,
+    "key": "char_dating_branch_b_select_succeed_ack"
+  },
+  "2418": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2418,
+    "key": "char_dating_branch_b_select_failed_ack"
+  },
+  "1401": {
+    "value": "proto.MilkoutSettleReq",
+    "name": "MilkoutSettleReq",
+    "id": 1401,
+    "key": "milkout_settle_req"
+  },
+  "1402": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 1402,
+    "key": "milkout_settle_succeed_ack"
+  },
+  "1403": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1403,
+    "key": "milkout_settle_failed_ack"
+  },
+  "9601": {
+    "value": "proto.ActivityLevelsApplyReq",
+    "name": "ActivityLevelsApplyReq",
+    "id": 9601,
+    "key": "activity_levels_apply_req"
+  },
+  "9602": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 9602,
+    "key": "activity_levels_apply_succeed_ack"
+  },
+  "9603": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9603,
+    "key": "activity_levels_apply_failed_ack"
+  },
+  "9604": {
+    "value": "proto.ActivityLevelsSettleReq",
+    "name": "ActivityLevelsSettleReq",
+    "id": 9604,
+    "key": "activity_levels_settle_req"
+  },
+  "9605": {
+    "value": "proto.ActivityLevelsSettleResp",
+    "name": "ActivityLevelsSettleResp",
+    "id": 9605,
+    "key": "activity_levels_settle_succeed_ack"
+  },
+  "9606": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9606,
+    "key": "activity_levels_settle_failed_ack"
+  },
+  "9607": {
+    "value": "proto.ActivityLevelsSweepReq",
+    "name": "ActivityLevelsSweepReq",
+    "id": 9607,
+    "key": "activity_levels_sweep_req"
+  },
+  "9608": {
+    "value": "proto.ActivityLevelsSweepResp",
+    "name": "ActivityLevelsSweepResp",
+    "id": 9608,
+    "key": "activity_levels_sweep_succeed_ack"
+  },
+  "9609": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9609,
+    "key": "activity_levels_sweep_failed_ack"
+  },
+  "4501": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4501,
+    "key": "infinity_tower_info_req"
+  },
+  "4502": {
+    "value": "proto.InfinityTowerInfoResp",
+    "name": "InfinityTowerInfoResp",
+    "id": 4502,
+    "key": "infinity_tower_info_succeed_ack"
+  },
+  "4503": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4503,
+    "key": "infinity_tower_info_failed_ack"
+  },
+  "4504": {
+    "value": "proto.InfinityTowerApplyReq",
+    "name": "InfinityTowerApplyReq",
+    "id": 4504,
+    "key": "infinity_tower_apply_req"
+  },
+  "4505": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4505,
+    "key": "infinity_tower_apply_succeed_ack"
+  },
+  "4506": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4506,
+    "key": "infinity_tower_apply_failed_ack"
+  },
+  "4507": {
+    "value": "proto.InfinityTowerSettleReq",
+    "name": "InfinityTowerSettleReq",
+    "id": 4507,
+    "key": "infinity_tower_settle_req"
+  },
+  "4508": {
+    "value": "proto.InfinityTowerSettleResp",
+    "name": "InfinityTowerSettleResp",
+    "id": 4508,
+    "key": "infinity_tower_settle_succeed_ack"
+  },
+  "4509": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4509,
+    "key": "infinity_tower_settle_failed_ack"
+  },
+  "4510": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4510,
+    "key": "infinity_tower_daily_reward_receive_req"
+  },
+  "4511": {
+    "value": "proto.InfinityTowerDailyRewardReceiveResp",
+    "name": "InfinityTowerDailyRewardReceiveResp",
+    "id": 4511,
+    "key": "infinity_tower_daily_reward_receive_succeed_ack"
+  },
+  "4512": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4512,
+    "key": "infinity_tower_daily_reward_receive_failed_ack"
+  },
+  "4513": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 4513,
+    "key": "infinity_tower_plot_reward_receive_req"
+  },
+  "4514": {
+    "value": "proto.InfinityTowerPlotRewardReceiveResp",
+    "name": "InfinityTowerPlotRewardReceiveResp",
+    "id": 4514,
+    "key": "infinity_tower_plot_reward_receive_succeed_ack"
+  },
+  "4515": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4515,
+    "key": "infinity_tower_plot_reward_receive_failed_ack"
+  },
+  "7601": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 7601,
+    "key": "story_set_info_req"
+  },
+  "7602": {
+    "value": "proto.StorySetInfoResp",
+    "name": "StorySetInfoResp",
+    "id": 7602,
+    "key": "story_set_info_succeed_ack"
+  },
+  "7603": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7603,
+    "key": "story_set_info_failed_ack"
+  },
+  "7604": {
+    "value": "proto.StorySetRewardReceiveReq",
+    "name": "StorySetRewardReceiveReq",
+    "id": 7604,
+    "key": "story_set_reward_receive_req"
+  },
+  "7605": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 7605,
+    "key": "story_set_reward_receive_succeed_ack"
+  },
+  "7606": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7606,
+    "key": "story_set_reward_receive_failed_ack"
+  },
+  "5114": {
+    "value": "proto.MallMonthlyCardList",
+    "name": "MallMonthlyCardList",
+    "id": 5114,
+    "key": "mall_monthlyCard_list_succeed_ack"
+  },
+  "6201": {
+    "value": "proto.JointDrillApplyReq",
+    "name": "JointDrillApplyReq",
+    "id": 6201,
+    "key": "joint_drill_apply_req"
+  },
+  "6202": {
+    "value": "proto.JointDrillApplyResp",
+    "name": "JointDrillApplyResp",
+    "id": 6202,
+    "key": "joint_drill_apply_succeed_ack"
+  },
+  "1101": {
+    "value": "proto.ItemUseReq",
+    "name": "ItemUseReq",
+    "id": 1101,
+    "key": "item_use_req"
+  },
+  "1102": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 1102,
+    "key": "item_use_succeed_ack"
+  },
+  "2501": {
+    "value": "proto.CharGemGenerateReq",
+    "name": "CharGemGenerateReq",
+    "id": 2501,
+    "key": "char_gem_generate_req"
+  },
+  "2502": {
+    "value": "proto.CharGemGenerateResp",
+    "name": "CharGemGenerateResp",
+    "id": 2502,
+    "key": "char_gem_generate_succeed_ack"
+  },
+  "2503": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2503,
+    "key": "char_gem_generate_failed_ack"
+  },
+  "2504": {
+    "value": "proto.CharGemRefreshReq",
+    "name": "CharGemRefreshReq",
+    "id": 2504,
+    "key": "char_gem_refresh_req"
+  },
+  "2505": {
+    "value": "proto.CharGemRefreshResp",
+    "name": "CharGemRefreshResp",
+    "id": 2505,
+    "key": "char_gem_refresh_succeed_ack"
+  },
+  "2506": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2506,
+    "key": "char_gem_refresh_failed_ack"
+  },
+  "2507": {
+    "value": "proto.CharGemReplaceAttributeReq",
+    "name": "CharGemReplaceAttributeReq",
+    "id": 2507,
+    "key": "char_gem_replace_attribute_req"
+  },
+  "2508": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 2508,
+    "key": "char_gem_replace_attribute_succeed_ack"
+  },
+  "2509": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2509,
+    "key": "char_gem_replace_attribute_failed_ack"
+  },
+  "2510": {
+    "value": "proto.CharGemUpdateGemLockStatusReq",
+    "name": "CharGemUpdateGemLockStatusReq",
+    "id": 2510,
+    "key": "char_gem_update_gem_lock_status_req"
+  },
+  "2511": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 2511,
+    "key": "char_gem_update_gem_lock_status_succeed_ack"
+  },
+  "2512": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2512,
+    "key": "char_gem_update_gem_lock_status_failed_ack"
+  },
+  "2513": {
+    "value": "proto.CharGemUsePresetReq",
+    "name": "CharGemUsePresetReq",
+    "id": 2513,
+    "key": "char_gem_use_preset_req"
+  },
+  "2514": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 2514,
+    "key": "char_gem_use_preset_succeed_ack"
+  },
+  "2515": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2515,
+    "key": "char_gem_use_preset_failed_ack"
+  },
+  "2516": {
+    "value": "proto.CharGemRenamePresetReq",
+    "name": "CharGemRenamePresetReq",
+    "id": 2516,
+    "key": "char_gem_rename_preset_req"
+  },
+  "2517": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 2517,
+    "key": "char_gem_rename_preset_succeed_ack"
+  },
+  "2518": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2518,
+    "key": "char_gem_rename_preset_failed_ack"
+  },
+  "2519": {
+    "value": "proto.CharGemEquipGemReq",
+    "name": "CharGemEquipGemReq",
+    "id": 2519,
+    "key": "char_gem_equip_gem_req"
+  },
+  "2520": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 2520,
+    "key": "char_gem_equip_gem_succeed_ack"
+  },
+  "2521": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2521,
+    "key": "char_gem_equip_gem_failed_ack"
+  },
+  "2522": {
+    "value": "proto.CharGemOverlockRevertReq",
+    "name": "CharGemOverlockRevertReq",
+    "id": 2522,
+    "key": "char_gem_overlock_revert_req"
+  },
+  "2523": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 2523,
+    "key": "char_gem_overlock_revert_succeed_ack"
+  },
+  "2524": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2524,
+    "key": "char_gem_overlock_revert_failed_ack"
+  },
+  "2525": {
+    "value": "proto.CharGemOverlockReq",
+    "name": "CharGemOverlockReq",
+    "id": 2525,
+    "key": "char_gem_overlock_req"
+  },
+  "1503": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1503,
+    "key": "activity_gds_settle_failed_ack"
+  },
+  "2527": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2527,
+    "key": "char_gem_overlock_failed_ack"
+  },
+  "11201": {
+    "value": "proto.ActivityCookieSettleReq",
+    "name": "ActivityCookieSettleReq",
+    "id": 11201,
+    "key": "activity_cookie_settle_req"
+  },
+  "11115": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 11115,
+    "key": "score_boss_info_failed_ack"
+  },
+  "11114": {
+    "value": "proto.ScoreBossInfo",
+    "name": "ScoreBossInfo",
+    "id": 11114,
+    "key": "score_boss_info_succeed_ack"
+  },
+  "11113": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 11113,
+    "key": "score_boss_info_req"
+  },
+  "11112": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 11112,
+    "key": "score_boss_star_reward_receive_failed_ack"
+  },
+  "11111": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 11111,
+    "key": "score_boss_star_reward_receive_succeed_ack"
+  },
+  "11110": {
+    "value": "proto.ScoreBossStarRewardReceiveReq",
+    "name": "ScoreBossStarRewardReceiveReq",
+    "id": 11110,
+    "key": "score_boss_star_reward_receive_req"
+  },
+  "11109": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 11109,
+    "key": "score_boss_rank_failed_ack"
+  },
+  "11108": {
+    "value": "proto.ScoreBossRankInfo",
+    "name": "ScoreBossRankInfo",
+    "id": 11108,
+    "key": "score_boss_rank_succeed_ack"
+  },
+  "11107": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 11107,
+    "key": "score_boss_rank_req"
+  },
+  "11106": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 11106,
+    "key": "score_boss_settle_failed_ack"
+  },
+  "11105": {
+    "value": "proto.ScoreBossSettleResp",
+    "name": "ScoreBossSettleResp",
+    "id": 11105,
+    "key": "score_boss_settle_succeed_ack"
+  },
+  "9701": {
+    "value": "proto.ActivityAvgRewardReceiveReq",
+    "name": "ActivityAvgRewardReceiveReq",
+    "id": 9701,
+    "key": "activity_avg_reward_receive_req"
+  },
+  "9702": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 9702,
+    "key": "activity_avg_reward_receive_succeed_ack"
+  },
+  "9703": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9703,
+    "key": "activity_avg_reward_receive_failed_ack"
+  },
+  "1019": {
+    "value": "proto.PlayerDestroy",
+    "name": "PlayerDestroy",
+    "id": 1019,
+    "key": "player_destroy_succeed_ack"
+  },
+  "1020": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1020,
+    "key": "player_destroy_failed_ack"
+  },
+  "1021": {
+    "value": "proto.PlayerBoardSetReq",
+    "name": "PlayerBoardSetReq",
+    "id": 1021,
+    "key": "player_board_set_req"
+  },
+  "1023": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1023,
+    "key": "player_board_set_failed_ack"
+  },
+  "8205": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 8205,
+    "key": "vampire_survivor_area_change_succeed_ack"
+  },
+  "8206": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8206,
+    "key": "vampire_survivor_area_change_failed_ack"
+  },
+  "8207": {
+    "value": "proto.VampireSurvivorSettleReq",
+    "name": "VampireSurvivorSettleReq",
+    "id": 8207,
+    "key": "vampire_survivor_settle_req"
+  },
+  "8208": {
+    "value": "proto.VampireSurvivorSettleResp",
+    "name": "VampireSurvivorSettleResp",
+    "id": 8208,
+    "key": "vampire_survivor_settle_succeed_ack"
+  },
+  "8209": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8209,
+    "key": "vampire_survivor_settle_failed_ack"
+  },
+  "8210": {
+    "value": "proto.VampireSurvivorRewardSelectReq",
+    "name": "VampireSurvivorRewardSelectReq",
+    "id": 8210,
+    "key": "vampire_survivor_reward_select_req"
+  },
+  "8211": {
+    "value": "proto.VampireSurvivorRewardSelectResp",
+    "name": "VampireSurvivorRewardSelectResp",
+    "id": 8211,
+    "key": "vampire_survivor_reward_select_succeed_ack"
+  },
+  "8212": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8212,
+    "key": "vampire_survivor_reward_select_failed_ack"
+  },
+  "4601": {
+    "value": "proto.StarTowerApplyReq",
+    "name": "StarTowerApplyReq",
+    "id": 4601,
+    "key": "star_tower_apply_req"
+  },
+  "4602": {
+    "value": "proto.StarTowerApplyResp",
+    "name": "StarTowerApplyResp",
+    "id": 4602,
+    "key": "star_tower_apply_succeed_ack"
+  },
+  "4603": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4603,
+    "key": "star_tower_apply_failed_ack"
+  },
+  "8213": {
+    "value": "proto.VampireSurvivorRewardChestReq",
+    "name": "VampireSurvivorRewardChestReq",
+    "id": 8213,
+    "key": "vampire_survivor_reward_chest_req"
+  },
+  "8214": {
+    "value": "proto.VampireSurvivorRewardChestResp",
+    "name": "VampireSurvivorRewardChestResp",
+    "id": 8214,
+    "key": "vampire_survivor_reward_chest_succeed_ack"
+  },
+  "8215": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8215,
+    "key": "vampire_survivor_reward_chest_failed_ack"
+  },
+  "4607": {
+    "value": "proto.StarTowerInteractReq",
+    "name": "StarTowerInteractReq",
+    "id": 4607,
+    "key": "star_tower_interact_req"
+  },
+  "4608": {
+    "value": "proto.StarTowerInteractResp",
+    "name": "StarTowerInteractResp",
+    "id": 4608,
+    "key": "star_tower_interact_succeed_ack"
+  },
+  "4609": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4609,
+    "key": "star_tower_interact_failed_ack"
+  },
+  "4610": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4610,
+    "key": "star_tower_info_req"
+  },
+  "4611": {
+    "value": "proto.StarTowerInfo",
+    "name": "StarTowerInfo",
+    "id": 4611,
+    "key": "star_tower_info_succeed_ack"
+  },
+  "4612": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4612,
+    "key": "star_tower_info_failed_ack"
+  },
+  "4613": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4613,
+    "key": "star_tower_give_up_req"
+  },
+  "4614": {
+    "value": "proto.StarTowerGiveUpResp",
+    "name": "StarTowerGiveUpResp",
+    "id": 4614,
+    "key": "star_tower_give_up_succeed_ack"
+  },
+  "4615": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4615,
+    "key": "star_tower_give_up_failed_ack"
+  },
+  "8216": {
+    "value": "proto.VampireSurvivorQuestRewardReceiveReq",
+    "name": "VampireSurvivorQuestRewardReceiveReq",
+    "id": 8216,
+    "key": "vampire_survivor_quest_reward_receive_req"
+  },
+  "8217": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 8217,
+    "key": "vampire_survivor_quest_reward_receive_succeed_ack"
+  },
+  "8218": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8218,
+    "key": "vampire_survivor_quest_reward_receive_failed_ack"
+  },
+  "8224": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8224,
+    "key": "vampire_survivor_extra_reward_select_failed_ack"
+  },
+  "10055": {
+    "value": "proto.MilkoutCharacterUnlockNotify",
+    "name": "MilkoutCharacterUnlockNotify",
+    "id": 10055,
+    "key": "milkout_character_unlock_notify"
+  },
+  "10054": {
+    "value": "proto.ItemTpl",
+    "name": "ItemTpl",
+    "id": 10054,
+    "key": "item_expired_change_notify"
+  },
+  "10053": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 10053,
+    "key": "activity_end_item_change_notify"
+  },
+  "10052": {
+    "value": "proto.OrderCollected",
+    "name": "OrderCollected",
+    "id": 10052,
+    "key": "order_collected_notify"
+  },
+  "10051": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 10051,
+    "key": "vampire_survivor_new_season_notify"
+  },
+  "10050": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 10050,
+    "key": "story_set_state_notify"
+  },
+  "10049": {
+    "value": "proto.ActivityMiningEnterLayerNotify",
+    "name": "ActivityMiningEnterLayerNotify",
+    "id": 10049,
+    "key": "activity_mining_enter_layer_notify"
+  },
+  "10048": {
+    "value": "proto.PlayerHeadIconChangeNotify",
+    "name": "PlayerHeadIconChangeNotify",
+    "id": 10048,
+    "key": "player_head_icon_change_notify"
+  },
+  "10047": {
+    "value": "proto.UI64",
+    "name": "UI64",
+    "id": 10047,
+    "key": "force_update_notify"
+  },
+  "2324": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2324,
+    "key": "char_affinity_quest_reward_receive_failed_ack"
+  },
+  "1108": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 1108,
+    "key": "item_product_succeed_ack"
+  },
+  "1107": {
+    "value": "proto.ItemProductReq",
+    "name": "ItemProductReq",
+    "id": 1107,
+    "key": "item_product_req"
+  },
+  "1106": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1106,
+    "key": "gem_convert_failed_ack"
+  },
+  "1105": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 1105,
+    "key": "gem_convert_succeed_ack"
+  },
+  "1104": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 1104,
+    "key": "gem_convert_req"
+  },
+  "1103": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1103,
+    "key": "item_use_failed_ack"
+  },
+  "9751": {
+    "value": "proto.ActivityShopPurchaseReq",
+    "name": "ActivityShopPurchaseReq",
+    "id": 9751,
+    "key": "activity_shop_purchase_req"
+  },
+  "9752": {
+    "value": "proto.ActivityShopPurchaseResp",
+    "name": "ActivityShopPurchaseResp",
+    "id": 9752,
+    "key": "activity_shop_purchase_succeed_ack"
+  },
+  "9753": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9753,
+    "key": "activity_shop_purchase_failed_ack"
+  },
+  "7211": {
+    "value": "proto.TravelerDuelQuestRewardReceiveResp",
+    "name": "TravelerDuelQuestRewardReceiveResp",
+    "id": 7211,
+    "key": "traveler_duel_quest_reward_receive_succeed_ack"
+  },
+  "10038": {
+    "value": "proto.TowerBookFateCardRewardChangeNotify",
+    "name": "TowerBookFateCardRewardChangeNotify",
+    "id": 10038,
+    "key": "tower_book_fate_card_reward_notify"
+  },
+  "10037": {
+    "value": "proto.TowerBookFateCardCollectNotify",
+    "name": "TowerBookFateCardCollectNotify",
+    "id": 10037,
+    "key": "tower_book_fate_card_collect_notify"
+  },
+  "10036": {
+    "value": "proto.ActivityLogin",
+    "name": "ActivityLogin",
+    "id": 10036,
+    "key": "activity_login_rewards_notify"
+  },
+  "10035": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 10035,
+    "key": "character_fragments_overflow_change_notify"
+  },
+  "10034": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 10034,
+    "key": "phone_chat_change_notify"
+  },
+  "10033": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 10033,
+    "key": "infinity_tower_rewards_state_notify"
+  },
+  "10032": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 10032,
+    "key": "mail_overflow_notify"
+  },
+  "2601": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 2601,
+    "key": "char_favorite_set_req"
+  },
+  "2602": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 2602,
+    "key": "char_favorite_set_succeed_ack"
+  },
+  "2603": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2603,
+    "key": "char_favorite_set_failed_ack"
+  },
+  "10031": {
+    "value": "proto.CharAffinityRewardState",
+    "name": "CharAffinityRewardState",
+    "id": 10031,
+    "key": "char_affinity_reward_state_notify"
+  },
+  "10030": {
+    "value": "proto.ActivityQuest",
+    "name": "ActivityQuest",
+    "id": 10030,
+    "key": "activity_quest_change_notify"
+  },
+  "10029": {
+    "value": "proto.Activity",
+    "name": "Activity",
+    "id": 10029,
+    "key": "activity_change_notify"
+  },
+  "10028": {
+    "value": "proto.Dictionary",
+    "name": "Dictionary",
+    "id": 10028,
+    "key": "dictionary_change_notify"
+  },
+  "10027": {
+    "value": "proto.MallPackageState",
+    "name": "MallPackageState",
+    "id": 10027,
+    "key": "mall_package_state_notify"
+  },
+  "10026": {
+    "value": "proto.QuestState",
+    "name": "QuestState",
+    "id": 10026,
+    "key": "quest_state_notify"
+  },
+  "10025": {
+    "value": "proto.MonthlyCardRewards",
+    "name": "MonthlyCardRewards",
+    "id": 10025,
+    "key": "monthly_card_rewards_notify"
+  },
+  "10024": {
+    "value": "proto.HandbookInfo",
+    "name": "HandbookInfo",
+    "id": 10024,
+    "key": "handbook_change_notify"
+  },
+  "10023": {
+    "value": "proto.SkinChange",
+    "name": "SkinChange",
+    "id": 10023,
+    "key": "character_skin_change_notify"
+  },
+  "10022": {
+    "value": "proto.Skin",
+    "name": "Skin",
+    "id": 10022,
+    "key": "character_skin_gain_notify"
+  },
+  "10021": {
+    "value": "proto.AchievementState",
+    "name": "AchievementState",
+    "id": 10021,
+    "key": "achievement_state_notify"
+  },
+  "10020": {
+    "value": "proto.Achievement",
+    "name": "Achievement",
+    "id": 10020,
+    "key": "achievement_change_notify"
+  },
+  "10019": {
+    "value": "proto.CharAdvanceRewardState",
+    "name": "CharAdvanceRewardState",
+    "id": 10019,
+    "key": "char_advance_reward_state_notify"
+  },
+  "10018": {
+    "value": "proto.WorldClassRewardState",
+    "name": "WorldClassRewardState",
+    "id": 10018,
+    "key": "world_class_reward_state_notify"
+  },
+  "10017": {
+    "value": "proto.BattlePassState",
+    "name": "BattlePassState",
+    "id": 10017,
+    "key": "battle_pass_state_notify"
+  },
+  "10016": {
+    "value": "proto.StarTowerBookEventChange",
+    "name": "StarTowerBookEventChange",
+    "id": 10016,
+    "key": "star_tower_book_event_notify"
+  },
+  "7217": {
+    "value": "proto.RankChange",
+    "name": "RankChange",
+    "id": 7217,
+    "key": "traveler_duel_rank_upload_succeed_ack"
+  },
+  "7218": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7218,
+    "key": "traveler_duel_rank_upload_failed_ack"
+  },
+  "7401": {
+    "value": "proto.SkillInstanceApplyReq",
+    "name": "SkillInstanceApplyReq",
+    "id": 7401,
+    "key": "skill_instance_apply_req"
+  },
+  "7402": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 7402,
+    "key": "skill_instance_apply_succeed_ack"
+  },
+  "7403": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7403,
+    "key": "skill_instance_apply_failed_ack"
+  },
+  "7404": {
+    "value": "proto.SkillInstanceSettleReq",
+    "name": "SkillInstanceSettleReq",
+    "id": 7404,
+    "key": "skill_instance_settle_req"
+  },
+  "7406": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7406,
+    "key": "skill_instance_settle_failed_ack"
+  },
+  "2325": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 2325,
+    "key": "char_recruitment_req"
+  },
+  "2326": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 2326,
+    "key": "char_recruitment_succeed_ack"
+  },
+  "7036": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7036,
+    "key": "char_gem_instance_sweep_failed_ack"
+  },
+  "7035": {
+    "value": "proto.CharGemInstanceSweepResp",
+    "name": "CharGemInstanceSweepResp",
+    "id": 7035,
+    "key": "char_gem_instance_sweep_succeed_ack"
+  },
+  "7034": {
+    "value": "proto.CharGemInstanceSweepReq",
+    "name": "CharGemInstanceSweepReq",
+    "id": 7034,
+    "key": "char_gem_instance_sweep_req"
+  },
+  "7033": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7033,
+    "key": "char_gem_instance_settle_failed_ack"
+  },
+  "7032": {
+    "value": "proto.CharGemInstanceSettleResp",
+    "name": "CharGemInstanceSettleResp",
+    "id": 7032,
+    "key": "char_gem_instance_settle_succeed_ack"
+  },
+  "7031": {
+    "value": "proto.CharGemInstanceSettleReq",
+    "name": "CharGemInstanceSettleReq",
+    "id": 7031,
+    "key": "char_gem_instance_settle_req"
+  },
+  "7030": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7030,
+    "key": "char_gem_instance_apply_failed_ack"
+  },
+  "1234": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1234,
+    "key": "friend_recommendation_get_req"
+  },
+  "1235": {
+    "value": "proto.FriendRecommendationGetResp",
+    "name": "FriendRecommendationGetResp",
+    "id": 1235,
+    "key": "friend_recommendation_get_succeed_ack"
+  },
+  "1236": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1236,
+    "key": "friend_recommendation_get_failed_ack"
+  },
+  "9818": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9818,
+    "key": "battle_pass_quest_reward_receive_failed_ack"
+  },
+  "9801": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 9801,
+    "key": "battle_pass_info_req"
+  },
+  "9802": {
+    "value": "proto.BattlePassInfo",
+    "name": "BattlePassInfo",
+    "id": 9802,
+    "key": "battle_pass_info_succeed_ack"
+  },
+  "9803": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9803,
+    "key": "battle_pass_info_failed_ack"
+  },
+  "9804": {
+    "value": "proto.BattlePassRewardReceiveReq",
+    "name": "BattlePassRewardReceiveReq",
+    "id": 9804,
+    "key": "battle_pass_reward_receive_req"
+  },
+  "9805": {
+    "value": "proto.BattlePassRewardReceiveResp",
+    "name": "BattlePassRewardReceiveResp",
+    "id": 9805,
+    "key": "battle_pass_reward_receive_succeed_ack"
+  },
+  "9806": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9806,
+    "key": "battle_pass_reward_receive_failed_ack"
+  },
+  "9807": {
+    "value": "proto.UI32V",
+    "name": "UI32V",
+    "id": 9807,
+    "key": "battle_pass_level_buy_req"
+  },
+  "9808": {
+    "value": "proto.BattlePassLevelBuyResp",
+    "name": "BattlePassLevelBuyResp",
+    "id": 9808,
+    "key": "battle_pass_level_buy_succeed_ack"
+  },
+  "9809": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9809,
+    "key": "battle_pass_level_buy_failed_ack"
+  },
+  "9810": {
+    "value": "proto.BattlePassOrderReq",
+    "name": "BattlePassOrderReq",
+    "id": 9810,
+    "key": "battle_pass_order_req"
+  },
+  "9811": {
+    "value": "proto.OrderInfo",
+    "name": "OrderInfo",
+    "id": 9811,
+    "key": "battle_pass_order_succeed_ack"
+  },
+  "9812": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9812,
+    "key": "battle_pass_order_failed_ack"
+  },
+  "9813": {
+    "value": "proto.String",
+    "name": "String",
+    "id": 9813,
+    "key": "battle_pass_order_collect_req"
+  },
+  "9814": {
+    "value": "proto.BattlePassOrderCollectResp",
+    "name": "BattlePassOrderCollectResp",
+    "id": 9814,
+    "key": "battle_pass_order_collect_succeed_ack"
+  },
+  "9815": {
+    "value": "proto.CollectResp",
+    "name": "CollectResp",
+    "id": 9815,
+    "key": "battle_pass_order_collect_failed_ack"
+  },
+  "4701": {
+    "value": "proto.StarTowerBuildWhetherSaveReq",
+    "name": "StarTowerBuildWhetherSaveReq",
+    "id": 4701,
+    "key": "star_tower_build_whether_save_req"
+  },
+  "4702": {
+    "value": "proto.StarTowerBuildWhetherSaveResp",
+    "name": "StarTowerBuildWhetherSaveResp",
+    "id": 4702,
+    "key": "star_tower_build_whether_save_succeed_ack"
+  },
+  "4703": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4703,
+    "key": "star_tower_build_whether_save_failed_ack"
+  },
+  "4704": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4704,
+    "key": "star_tower_build_brief_list_get_req"
+  },
+  "4705": {
+    "value": "proto.StarTowerBuildBriefListGetResp",
+    "name": "StarTowerBuildBriefListGetResp",
+    "id": 4705,
+    "key": "star_tower_build_brief_list_get_succeed_ack"
+  },
+  "4706": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4706,
+    "key": "star_tower_build_brief_list_get_failed_ack"
+  },
+  "4707": {
+    "value": "proto.StarTowerBuildDetailGetReq",
+    "name": "StarTowerBuildDetailGetReq",
+    "id": 4707,
+    "key": "star_tower_build_detail_get_req"
+  },
+  "4708": {
+    "value": "proto.StarTowerBuildDetailGetResp",
+    "name": "StarTowerBuildDetailGetResp",
+    "id": 4708,
+    "key": "star_tower_build_detail_get_succeed_ack"
+  },
+  "4709": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4709,
+    "key": "star_tower_build_detail_get_failed_ack"
+  },
+  "4710": {
+    "value": "proto.StarTowerBuildDeleteReq",
+    "name": "StarTowerBuildDeleteReq",
+    "id": 4710,
+    "key": "star_tower_build_delete_req"
+  },
+  "4711": {
+    "value": "proto.StarTowerBuildDeleteResp",
+    "name": "StarTowerBuildDeleteResp",
+    "id": 4711,
+    "key": "star_tower_build_delete_succeed_ack"
+  },
+  "4712": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4712,
+    "key": "star_tower_build_delete_failed_ack"
+  },
+  "4713": {
+    "value": "proto.StarTowerBuildNameSetReq",
+    "name": "StarTowerBuildNameSetReq",
+    "id": 4713,
+    "key": "star_tower_build_name_set_req"
+  },
+  "4714": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4714,
+    "key": "star_tower_build_name_set_succeed_ack"
+  },
+  "4715": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4715,
+    "key": "star_tower_build_name_set_failed_ack"
+  },
+  "4716": {
+    "value": "proto.StarTowerBuildLockUnlockReq",
+    "name": "StarTowerBuildLockUnlockReq",
+    "id": 4716,
+    "key": "star_tower_build_lock_unlock_req"
+  },
+  "4717": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4717,
+    "key": "star_tower_build_lock_unlock_succeed_ack"
+  },
+  "4718": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4718,
+    "key": "star_tower_build_lock_unlock_failed_ack"
+  },
+  "4719": {
+    "value": "proto.StarTowerBuildPreferenceSetReq",
+    "name": "StarTowerBuildPreferenceSetReq",
+    "id": 4719,
+    "key": "star_tower_build_preference_set_req"
+  },
+  "4720": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4720,
+    "key": "star_tower_build_preference_set_succeed_ack"
+  },
+  "4721": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4721,
+    "key": "star_tower_build_preference_set_failed_ack"
+  },
+  "4722": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4722,
+    "key": "potential_preselection_list_req"
+  },
+  "4723": {
+    "value": "proto.PotentialPreselectionList",
+    "name": "PotentialPreselectionList",
+    "id": 4723,
+    "key": "potential_preselection_list_succeed_ack"
+  },
+  "4724": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4724,
+    "key": "potential_preselection_list_failed_ack"
+  },
+  "4725": {
+    "value": "proto.PotentialPreselectionImportReq",
+    "name": "PotentialPreselectionImportReq",
+    "id": 4725,
+    "key": "potential_preselection_import_req"
+  },
+  "4726": {
+    "value": "proto.PotentialPreselection",
+    "name": "PotentialPreselection",
+    "id": 4726,
+    "key": "potential_preselection_import_succeed_ack"
+  },
+  "4727": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4727,
+    "key": "potential_preselection_import_failed_ack"
+  },
+  "4728": {
+    "value": "proto.PotentialPreselectionNameSetReq",
+    "name": "PotentialPreselectionNameSetReq",
+    "id": 4728,
+    "key": "potential_preselection_name_set_req"
+  },
+  "4729": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4729,
+    "key": "potential_preselection_name_set_succeed_ack"
+  },
+  "4730": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4730,
+    "key": "potential_preselection_name_set_failed_ack"
+  },
+  "4731": {
+    "value": "proto.PotentialPreselectionPreferenceSetReq",
+    "name": "PotentialPreselectionPreferenceSetReq",
+    "id": 4731,
+    "key": "potential_preselection_preference_set_req"
+  },
+  "4732": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4732,
+    "key": "potential_preselection_preference_set_succeed_ack"
+  },
+  "4733": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4733,
+    "key": "potential_preselection_preference_set_failed_ack"
+  },
+  "4734": {
+    "value": "proto.PotentialPreselectionUpdateReq",
+    "name": "PotentialPreselectionUpdateReq",
+    "id": 4734,
+    "key": "potential_preselection_update_req"
+  },
+  "4735": {
+    "value": "proto.PotentialPreselection",
+    "name": "PotentialPreselection",
+    "id": 4735,
+    "key": "potential_preselection_update_succeed_ack"
+  },
+  "4736": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4736,
+    "key": "potential_preselection_update_failed_ack"
+  },
+  "4737": {
+    "value": "proto.PotentialPreselectionDeleteReq",
+    "name": "PotentialPreselectionDeleteReq",
+    "id": 4737,
+    "key": "potential_preselection_delete_req"
+  },
+  "4738": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4738,
+    "key": "potential_preselection_delete_succeed_ack"
+  },
+  "4739": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4739,
+    "key": "potential_preselection_delete_failed_ack"
+  },
+  "9817": {
+    "value": "proto.BattlePassQuestRewardResp",
+    "name": "BattlePassQuestRewardResp",
+    "id": 9817,
+    "key": "battle_pass_quest_reward_receive_succeed_ack"
+  },
+  "9816": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 9816,
+    "key": "battle_pass_quest_reward_receive_req"
+  },
+  "9403": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9403,
+    "key": "activity_trial_reward_receive_failed_ack"
+  },
+  "9402": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 9402,
+    "key": "activity_trial_reward_receive_succeed_ack"
+  },
+  "9401": {
+    "value": "proto.ActivityTrialRewardReceiveReq",
+    "name": "ActivityTrialRewardReceiveReq",
+    "id": 9401,
+    "key": "activity_trial_reward_receive_req"
+  },
+  "9305": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 9305,
+    "key": "talent_reset_succeed_ack"
+  },
+  "9304": {
+    "value": "proto.TalentResetReq",
+    "name": "TalentResetReq",
+    "id": 9304,
+    "key": "talent_reset_req"
+  },
+  "9303": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9303,
+    "key": "talent_unlock_failed_ack"
+  },
+  "9302": {
+    "value": "proto.TalentUnlockResp",
+    "name": "TalentUnlockResp",
+    "id": 9302,
+    "key": "talent_unlock_succeed_ack"
+  },
+  "9301": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 9301,
+    "key": "talent_unlock_req"
+  },
+  "9209": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9209,
+    "key": "phone_contacts_top_failed_ack"
+  },
+  "9208": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 9208,
+    "key": "phone_contacts_top_succeed_ack"
+  },
+  "9207": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 9207,
+    "key": "phone_contacts_top_req"
+  },
+  "9206": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9206,
+    "key": "phone_contacts_report_failed_ack"
+  },
+  "9205": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 9205,
+    "key": "phone_contacts_report_succeed_ack"
+  },
+  "9204": {
+    "value": "proto.PhoneContactsReportReq",
+    "name": "PhoneContactsReportReq",
+    "id": 9204,
+    "key": "phone_contacts_report_req"
+  },
+  "9203": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9203,
+    "key": "phone_contacts_info_failed_ack"
+  },
+  "9202": {
+    "value": "proto.PhoneContactsInfoResp",
+    "name": "PhoneContactsInfoResp",
+    "id": 9202,
+    "key": "phone_contacts_info_succeed_ack"
+  },
+  "9201": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 9201,
+    "key": "phone_contacts_info_req"
+  },
+  "2328": {
+    "value": "proto.CharAffinityGiftSendReq",
+    "name": "CharAffinityGiftSendReq",
+    "id": 2328,
+    "key": "char_affinity_gift_send_req"
+  },
+  "2329": {
+    "value": "proto.CharAffinityGiftSendResp",
+    "name": "CharAffinityGiftSendResp",
+    "id": 2329,
+    "key": "char_affinity_gift_send_succeed_ack"
+  },
+  "2330": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2330,
+    "key": "char_affinity_gift_send_failed_ack"
+  },
+  "1109": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1109,
+    "key": "item_product_failed_ack"
+  },
+  "1110": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1110,
+    "key": "fragments_convert_req"
+  },
+  "1111": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 1111,
+    "key": "fragments_convert_succeed_ack"
+  },
+  "4301": {
+    "value": "proto.ActivityTaskRewardReceiveReq",
+    "name": "ActivityTaskRewardReceiveReq",
+    "id": 4301,
+    "key": "activity_task_reward_receive_req"
+  },
+  "-2": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": -2,
+    "key": "sudo_succeed_ack"
+  },
+  "4303": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4303,
+    "key": "activity_task_reward_receive_failed_ack"
+  },
+  "4302": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 4302,
+    "key": "activity_task_reward_receive_succeed_ack"
+  },
+  "-10034": {
+    "value": "proto.GmCharUpNotify",
+    "name": "GmCharUpNotify",
+    "id": -10034,
+    "key": "char_up_change_notify"
+  },
+  "-10033": {
+    "value": "proto.GmTowerGrowthNodesNotify",
+    "name": "GmTowerGrowthNodesNotify",
+    "id": -10033,
+    "key": "tower_growth_node_change_notify"
+  },
+  "-10032": {
+    "value": "proto.GmHarmonySkillNotify",
+    "name": "GmHarmonySkillNotify",
+    "id": -10032,
+    "key": "st_harmony_skill_notify"
+  },
+  "5117": {
+    "value": "proto.OrderInfo",
+    "name": "OrderInfo",
+    "id": 5117,
+    "key": "mall_monthlyCard_order_succeed_ack"
+  },
+  "-3": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": -3,
+    "key": "sudo_failed_ack"
+  },
+  "1219": {
+    "value": "proto.FriendDeleteReq",
+    "name": "FriendDeleteReq",
+    "id": 1219,
+    "key": "friend_delete_req"
+  },
+  "1221": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1221,
+    "key": "friend_delete_failed_ack"
+  },
+  "1222": {
+    "value": "proto.FriendInvitesDeleteReq",
+    "name": "FriendInvitesDeleteReq",
+    "id": 1222,
+    "key": "friend_invites_delete_req"
+  },
+  "1223": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1223,
+    "key": "friend_invites_delete_succeed_ack"
+  },
+  "9126": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 9126,
+    "key": "activity_trekker_versus_apply_succeed_ack"
+  },
+  "9125": {
+    "value": "proto.ActivityTrekkerVersusApplyReq",
+    "name": "ActivityTrekkerVersusApplyReq",
+    "id": 9125,
+    "key": "activity_trekker_versus_apply_req"
+  },
+  "9124": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9124,
+    "key": "activity_tower_defense_level_settle_failed_ack"
+  },
+  "1226": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1226,
+    "key": "friend_star_set_succeed_ack"
+  },
+  "1227": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1227,
+    "key": "friend_star_set_failed_ack"
+  },
+  "1229": {
+    "value": "proto.FriendReceiveEnergyResp",
+    "name": "FriendReceiveEnergyResp",
+    "id": 1229,
+    "key": "friend_receive_energy_succeed_ack"
+  },
+  "1230": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1230,
+    "key": "friend_receive_energy_failed_ack"
+  },
+  "5118": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 5118,
+    "key": "mall_monthlyCard_order_failed_ack"
+  },
+  "9901": {
+    "value": "proto.String",
+    "name": "String",
+    "id": 9901,
+    "key": "redeem_code_req"
+  },
+  "9902": {
+    "value": "proto.RedeemCodeResp",
+    "name": "RedeemCodeResp",
+    "id": 9902,
+    "key": "redeem_code_succeed_ack"
+  },
+  "9903": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9903,
+    "key": "redeem_code_failed_ack"
+  },
+  "1233": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1233,
+    "key": "friend_send_energy_failed_ack"
+  },
+  "1232": {
+    "value": "proto.FriendSendEnergyResp",
+    "name": "FriendSendEnergyResp",
+    "id": 1232,
+    "key": "friend_send_energy_succeed_ack"
+  },
+  "1231": {
+    "value": "proto.FriendSendEnergyReq",
+    "name": "FriendSendEnergyReq",
+    "id": 1231,
+    "key": "friend_send_energy_req"
+  },
+  "5119": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 5119,
+    "key": "mall_package_list_req"
+  },
+  "1502": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 1502,
+    "key": "activity_gds_settle_succeed_ack"
+  },
+  "2526": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 2526,
+    "key": "char_gem_overlock_succeed_ack"
+  },
+  "3307": {
+    "value": "proto.AgentRewardReceiveReq",
+    "name": "AgentRewardReceiveReq",
+    "id": 3307,
+    "key": "agent_reward_receive_req"
+  },
+  "3306": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 3306,
+    "key": "agent_give_up_failed_ack"
+  },
+  "9107": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 9107,
+    "key": "activity_periodic_final_reward_receive_req"
+  },
+  "9106": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9106,
+    "key": "activity_periodic_reward_receive_failed_ack"
+  },
+  "9105": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 9105,
+    "key": "activity_periodic_reward_receive_succeed_ack"
+  },
+  "9104": {
+    "value": "proto.ActivityPeriodicRewardReq",
+    "name": "ActivityPeriodicRewardReq",
+    "id": 9104,
+    "key": "activity_periodic_reward_receive_req"
+  },
+  "4801": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4801,
+    "key": "build_convert_detail_list_get_req"
+  },
+  "4802": {
+    "value": "proto.BuildConvertDetailListGetResp",
+    "name": "BuildConvertDetailListGetResp",
+    "id": 4802,
+    "key": "build_convert_detail_list_get_succeed_ack"
+  },
+  "4803": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4803,
+    "key": "build_convert_detail_list_get_failed_ack"
+  },
+  "4804": {
+    "value": "proto.BuildConvertSubmitReq",
+    "name": "BuildConvertSubmitReq",
+    "id": 4804,
+    "key": "build_convert_submit_req"
+  },
+  "4805": {
+    "value": "proto.BuildConvertSubmitResp",
+    "name": "BuildConvertSubmitResp",
+    "id": 4805,
+    "key": "build_convert_submit_succeed_ack"
+  },
+  "4806": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4806,
+    "key": "build_convert_submit_failed_ack"
+  },
+  "4807": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 4807,
+    "key": "build_convert_group_reward_receive_req"
+  },
+  "4808": {
+    "value": "proto.BuildConvertGroupRewardReceiveResp",
+    "name": "BuildConvertGroupRewardReceiveResp",
+    "id": 4808,
+    "key": "build_convert_group_reward_receive_succeed_ack"
+  },
+  "4809": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4809,
+    "key": "build_convert_group_reward_receive_failed_ack"
+  },
+  "9103": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9103,
+    "key": "activity_detail_failed_ack"
+  },
+  "9102": {
+    "value": "proto.ActivityResp",
+    "name": "ActivityResp",
+    "id": 9102,
+    "key": "activity_detail_succeed_ack"
+  },
+  "5127": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 5127,
+    "key": "mall_shop_list_failed_ack"
+  },
+  "7212": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7212,
+    "key": "traveler_duel_quest_reward_receive_failed_ack"
+  },
+  "7213": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 7213,
+    "key": "traveler_duel_rank_req"
+  },
+  "9013": {
+    "value": "proto.MailPinRequest",
+    "name": "MailPinRequest",
+    "id": 9013,
+    "key": "mail_pin_req"
+  },
+  "9012": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9012,
+    "key": "mail_remove_failed_ack"
+  },
+  "9011": {
+    "value": "proto.MailRemoveResp",
+    "name": "MailRemoveResp",
+    "id": 9011,
+    "key": "mail_remove_succeed_ack"
+  },
+  "9010": {
+    "value": "proto.MailRequest",
+    "name": "MailRequest",
+    "id": 9010,
+    "key": "mail_remove_req"
+  },
+  "9009": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9009,
+    "key": "mail_recv_failed_ack"
+  },
+  "9008": {
+    "value": "proto.MailRecvResp",
+    "name": "MailRecvResp",
+    "id": 9008,
+    "key": "mail_recv_succeed_ack"
+  },
+  "9007": {
+    "value": "proto.MailRequest",
+    "name": "MailRequest",
+    "id": 9007,
+    "key": "mail_recv_req"
+  },
+  "9006": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9006,
+    "key": "mail_read_failed_ack"
+  },
+  "9005": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 9005,
+    "key": "mail_read_succeed_ack"
+  },
+  "7214": {
+    "value": "proto.TravelerDuelRankInfo",
+    "name": "TravelerDuelRankInfo",
+    "id": 7214,
+    "key": "traveler_duel_rank_succeed_ack"
+  },
+  "7215": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7215,
+    "key": "traveler_duel_rank_failed_ack"
+  },
+  "7216": {
+    "value": "proto.TravelerDuelBattleSamples",
+    "name": "TravelerDuelBattleSamples",
+    "id": 7216,
+    "key": "traveler_duel_rank_upload_req"
+  },
+  "9001": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 9001,
+    "key": "mail_list_req"
+  },
+  "8406": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8406,
+    "key": "activity_penguin_card_quest_reward_receive_failed_ack"
+  },
+  "8405": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 8405,
+    "key": "activity_penguin_card_quest_reward_receive_succeed_ack"
+  },
+  "8404": {
+    "value": "proto.ActivityPenguinCardQuestReceiveReq",
+    "name": "ActivityPenguinCardQuestReceiveReq",
+    "id": 8404,
+    "key": "activity_penguin_card_quest_reward_receive_req"
+  },
+  "8403": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8403,
+    "key": "activity_penguin_card_level_settle_failed_ack"
+  },
+  "8402": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 8402,
+    "key": "activity_penguin_card_level_settle_succeed_ack"
+  },
+  "8401": {
+    "value": "proto.ActivityPenguinCardSettleReq",
+    "name": "ActivityPenguinCardSettleReq",
+    "id": 8401,
+    "key": "activity_penguin_card_level_settle_req"
+  },
+  "8327": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8327,
+    "key": "player_last_read_update_failed_ack"
+  },
+  "8326": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 8326,
+    "key": "player_last_read_update_succeed_ack"
+  },
+  "8325": {
+    "value": "proto.LastRead",
+    "name": "LastRead",
+    "id": 8325,
+    "key": "player_last_read_update_req"
+  },
+  "8324": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8324,
+    "key": "activity_throw_gift_settle_failed_ack"
+  },
+  "8322": {
+    "value": "proto.ActivityThrowGiftSettleReq",
+    "name": "ActivityThrowGiftSettleReq",
+    "id": 8322,
+    "key": "activity_throw_gift_settle_req"
+  },
+  "8321": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8321,
+    "key": "activity_story_settle_failed_ack"
+  },
+  "8320": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 8320,
+    "key": "activity_story_settle_succeed_ack"
+  },
+  "8319": {
+    "value": "proto.ActivityStorySettleReq",
+    "name": "ActivityStorySettleReq",
+    "id": 8319,
+    "key": "activity_story_settle_req"
+  },
+  "8318": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8318,
+    "key": "activity_story_apply_failed_ack"
+  },
+  "8317": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 8317,
+    "key": "activity_story_apply_succeed_ack"
+  },
+  "8316": {
+    "value": "proto.ActivityStoryApplyReq",
+    "name": "ActivityStoryApplyReq",
+    "id": 8316,
+    "key": "activity_story_apply_req"
+  },
+  "8315": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8315,
+    "key": "vampire_survivor_info_failed_ack"
+  },
+  "8314": {
+    "value": "proto.VampireSurvivorInfoResp",
+    "name": "VampireSurvivorInfoResp",
+    "id": 8314,
+    "key": "vampire_survivor_info_succeed_ack"
+  },
+  "8313": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 8313,
+    "key": "vampire_survivor_info_req"
+  },
+  "8312": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8312,
+    "key": "vampire_talent_show_failed_ack"
+  },
+  "8311": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 8311,
+    "key": "vampire_talent_show_succeed_ack"
+  },
+  "8310": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 8310,
+    "key": "vampire_talent_show_req"
+  },
+  "8309": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8309,
+    "key": "vampire_talent_unlock_failed_ack"
+  },
+  "8308": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 8308,
+    "key": "vampire_talent_unlock_succeed_ack"
+  },
+  "8307": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 8307,
+    "key": "vampire_talent_unlock_req"
+  },
+  "8306": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8306,
+    "key": "vampire_talent_reset_failed_ack"
+  },
+  "8305": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 8305,
+    "key": "vampire_talent_reset_succeed_ack"
+  },
+  "8304": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 8304,
+    "key": "vampire_talent_reset_req"
+  },
+  "8303": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8303,
+    "key": "vampire_talent_detail_failed_ack"
+  },
+  "8302": {
+    "value": "proto.VampireTalentDetailResp",
+    "name": "VampireTalentDetailResp",
+    "id": 8302,
+    "key": "vampire_talent_detail_succeed_ack"
+  },
+  "8301": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 8301,
+    "key": "vampire_talent_detail_req"
+  },
+  "8227": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8227,
+    "key": "vampire_survivor_restart_failed_ack"
+  },
+  "8226": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 8226,
+    "key": "vampire_survivor_restart_succeed_ack"
+  },
+  "8225": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 8225,
+    "key": "vampire_survivor_restart_req"
+  },
+  "11001": {
+    "value": "proto.ActivityMiningApplyReq",
+    "name": "ActivityMiningApplyReq",
+    "id": 11001,
+    "key": "activity_mining_apply_req"
+  },
+  "11002": {
+    "value": "proto.ActivityMiningApplyResp",
+    "name": "ActivityMiningApplyResp",
+    "id": 11002,
+    "key": "activity_mining_apply_succeed_ack"
+  },
+  "11003": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 11003,
+    "key": "activity_mining_apply_failed_ack"
+  },
+  "11004": {
+    "value": "proto.ActivityMiningDigReq",
+    "name": "ActivityMiningDigReq",
+    "id": 11004,
+    "key": "activity_mining_dig_req"
+  },
+  "11005": {
+    "value": "proto.ActivityMiningDigResp",
+    "name": "ActivityMiningDigResp",
+    "id": 11005,
+    "key": "activity_mining_dig_succeed_ack"
+  },
+  "11006": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 11006,
+    "key": "activity_mining_dig_failed_ack"
+  },
+  "11007": {
+    "value": "proto.ActivityMiningMoveToNextLayerReq",
+    "name": "ActivityMiningMoveToNextLayerReq",
+    "id": 11007,
+    "key": "activity_mining_move_to_next_layer_req"
+  },
+  "11008": {
+    "value": "proto.ActivityMiningMoveToNextLayerResp",
+    "name": "ActivityMiningMoveToNextLayerResp",
+    "id": 11008,
+    "key": "activity_mining_move_to_next_layer_succeed_ack"
+  },
+  "11009": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 11009,
+    "key": "activity_mining_move_to_next_layer_failed_ack"
+  },
+  "11010": {
+    "value": "proto.ActivityMiningStoryRewardReceiveReq",
+    "name": "ActivityMiningStoryRewardReceiveReq",
+    "id": 11010,
+    "key": "activity_mining_story_reward_receive_req"
+  },
+  "11011": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 11011,
+    "key": "activity_mining_story_reward_receive_succeed_ack"
+  },
+  "11012": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 11012,
+    "key": "activity_mining_story_reward_receive_failed_ack"
+  },
+  "11013": {
+    "value": "proto.ActivityMiningQuestRewardReceiveReq",
+    "name": "ActivityMiningQuestRewardReceiveReq",
+    "id": 11013,
+    "key": "activity_mining_quest_reward_receive_req"
+  },
+  "11014": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 11014,
+    "key": "activity_mining_quest_reward_receive_succeed_ack"
+  },
+  "11015": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 11015,
+    "key": "activity_mining_quest_reward_receive_failed_ack"
+  },
+  "8204": {
+    "value": "proto.VampireSurvivorAreaChangeReq",
+    "name": "VampireSurvivorAreaChangeReq",
+    "id": 8204,
+    "key": "vampire_survivor_area_change_req"
+  },
+  "8203": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8203,
+    "key": "vampire_survivor_apply_failed_ack"
+  },
+  "8202": {
+    "value": "proto.VampireSurvivorApplyResp",
+    "name": "VampireSurvivorApplyResp",
+    "id": 8202,
+    "key": "vampire_survivor_apply_succeed_ack"
+  },
+  "8201": {
+    "value": "proto.VampireSurvivorApplyReq",
+    "name": "VampireSurvivorApplyReq",
+    "id": 8201,
+    "key": "vampire_survivor_apply_req"
+  },
+  "1501": {
+    "value": "proto.ActivityGDSSettleReq",
+    "name": "ActivityGDSSettleReq",
+    "id": 1501,
+    "key": "activity_gds_settle_req"
+  },
+  "1224": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1224,
+    "key": "friend_invites_delete_failed_ack"
+  },
+  "1225": {
+    "value": "proto.FriendStarSetReq",
+    "name": "FriendStarSetReq",
+    "id": 1225,
+    "key": "friend_star_set_req"
+  },
+  "10000": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 10000,
+    "key": "system_failed_ack"
+  },
+  "10001": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 10001,
+    "key": "player_new_notify"
+  },
+  "10002": {
+    "value": "proto.MailState",
+    "name": "MailState",
+    "id": 10002,
+    "key": "mail_state_notify"
+  },
+  "10003": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 10003,
+    "key": "player_relogin_notify"
+  },
+  "10004": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 10004,
+    "key": "token_expire_notify"
+  },
+  "10005": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 10005,
+    "key": "player_ban_notify"
+  },
+  "10006": {
+    "value": "proto.Quest",
+    "name": "Quest",
+    "id": 10006,
+    "key": "quest_change_notify"
+  },
+  "10007": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 10007,
+    "key": "week_boss_refresh_ticket_notify"
+  },
+  "10008": {
+    "value": "proto.NewAgent",
+    "name": "NewAgent",
+    "id": 10008,
+    "key": "agent_new_notify"
+  },
+  "10009": {
+    "value": "proto.WorldClassUpdate",
+    "name": "WorldClassUpdate",
+    "id": 10009,
+    "key": "world_class_change_notify"
+  },
+  "10010": {
+    "value": "proto.FriendEnergyState",
+    "name": "FriendEnergyState",
+    "id": 10010,
+    "key": "friend_energy_state_notify"
+  },
+  "10011": {
+    "value": "proto.SigninRewardUpdate",
+    "name": "SigninRewardUpdate",
+    "id": 10011,
+    "key": "signin_reward_change_notify"
+  },
+  "10012": {
+    "value": "proto.FriendState",
+    "name": "FriendState",
+    "id": 10012,
+    "key": "friend_state_notify"
+  },
+  "10013": {
+    "value": "proto.OrderStateChange",
+    "name": "OrderStateChange",
+    "id": 10013,
+    "key": "order_paid_notify"
+  },
+  "10014": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 10014,
+    "key": "order_revoke_notify"
+  },
+  "10015": {
+    "value": "proto.StarTowerBookPotentialChange",
+    "name": "StarTowerBookPotentialChange",
+    "id": 10015,
+    "key": "star_tower_book_potential_notify"
+  },
+  "4901": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4901,
+    "key": "star_tower_book_potential_brief_list_get_req"
+  },
+  "4902": {
+    "value": "proto.StarTowerBookPotentialBriefListResp",
+    "name": "StarTowerBookPotentialBriefListResp",
+    "id": 4902,
+    "key": "star_tower_book_potential_brief_list_get_succeed_ack"
+  },
+  "4903": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4903,
+    "key": "star_tower_book_potential_brief_list_get_failed_ack"
+  },
+  "4904": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 4904,
+    "key": "star_tower_book_char_potential_get_req"
+  },
+  "4905": {
+    "value": "proto.StarTowerBookPotentialGetResp",
+    "name": "StarTowerBookPotentialGetResp",
+    "id": 4905,
+    "key": "star_tower_book_char_potential_get_succeed_ack"
+  },
+  "4906": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4906,
+    "key": "star_tower_book_char_potential_get_failed_ack"
+  },
+  "4907": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 4907,
+    "key": "star_tower_book_potential_reward_receive_req"
+  },
+  "4908": {
+    "value": "proto.StarTowerBookPotentialRewardReceiveResp",
+    "name": "StarTowerBookPotentialRewardReceiveResp",
+    "id": 4908,
+    "key": "star_tower_book_potential_reward_receive_succeed_ack"
+  },
+  "4909": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4909,
+    "key": "star_tower_book_potential_reward_receive_failed_ack"
+  },
+  "9002": {
+    "value": "proto.Mails",
+    "name": "Mails",
+    "id": 9002,
+    "key": "mail_list_succeed_ack"
+  },
+  "9003": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9003,
+    "key": "mail_list_failed_ack"
+  },
+  "9004": {
+    "value": "proto.MailRequest",
+    "name": "MailRequest",
+    "id": 9004,
+    "key": "mail_read_req"
+  },
+  "4913": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 4913,
+    "key": "star_tower_book_event_reward_receive_req"
+  },
+  "4914": {
+    "value": "proto.StarTowerBookEventRewardReceiveResp",
+    "name": "StarTowerBookEventRewardReceiveResp",
+    "id": 4914,
+    "key": "star_tower_book_event_reward_receive_succeed_ack"
+  },
+  "4915": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4915,
+    "key": "star_tower_book_event_reward_receive_failed_ack"
+  },
+  "4916": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 4916,
+    "key": "npc_affinity_book_get_req"
+  },
+  "4917": {
+    "value": "proto.NPCAffinityBookGetResp",
+    "name": "NPCAffinityBookGetResp",
+    "id": 4917,
+    "key": "npc_affinity_book_get_succeed_ack"
+  },
+  "4918": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4918,
+    "key": "npc_affinity_book_get_failed_ack"
+  },
+  "4919": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 4919,
+    "key": "npc_affinity_plot_reward_receive_req"
+  },
+  "4920": {
+    "value": "proto.NPCAffinityPlotRewardReceiveResp",
+    "name": "NPCAffinityPlotRewardReceiveResp",
+    "id": 4920,
+    "key": "npc_affinity_plot_reward_receive_succeed_ack"
+  },
+  "4921": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 4921,
+    "key": "npc_affinity_plot_reward_receive_failed_ack"
+  },
+  "9014": {
+    "value": "proto.MailPinRequest",
+    "name": "MailPinRequest",
+    "id": 9014,
+    "key": "mail_pin_succeed_ack"
+  },
+  "9015": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9015,
+    "key": "mail_pin_failed_ack"
+  },
+  "10039": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 10039,
+    "key": "region_boss_level_challenge_ticket_notify"
+  },
+  "10040": {
+    "value": "proto.HonorChangeNotify",
+    "name": "HonorChangeNotify",
+    "id": 10040,
+    "key": "honor_change_notify"
+  },
+  "10041": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 10041,
+    "key": "activity_mining_daily_reward_notify"
+  },
+  "10042": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 10042,
+    "key": "activity_mining_supplement_reward_notify"
+  },
+  "10043": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 10043,
+    "key": "activity_mining_energy_convert_notify"
+  },
+  "10044": {
+    "value": "proto.NoticeChangeNotify",
+    "name": "NoticeChangeNotify",
+    "id": 10044,
+    "key": "notice_change_notify"
+  },
+  "10045": {
+    "value": "proto.ActivityState",
+    "name": "ActivityState",
+    "id": 10045,
+    "key": "activity_state_change_notify"
+  },
+  "10046": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 10046,
+    "key": "activity_joint_drill_refresh_ticket_notify"
+  },
+  "8001": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 8001,
+    "key": "energy_buy_req"
+  },
+  "8002": {
+    "value": "proto.EnergyBuyResp",
+    "name": "EnergyBuyResp",
+    "id": 8002,
+    "key": "energy_buy_succeed_ack"
+  },
+  "8003": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8003,
+    "key": "energy_buy_failed_ack"
+  },
+  "8004": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 8004,
+    "key": "energy_extract_req"
+  },
+  "8005": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 8005,
+    "key": "energy_extract_succeed_ack"
+  },
+  "8006": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8006,
+    "key": "energy_extract_failed_ack"
+  },
+  "8007": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 8007,
+    "key": "energy_info_req"
+  },
+  "8008": {
+    "value": "proto.Energy",
+    "name": "Energy",
+    "id": 8008,
+    "key": "energy_info_succeed_ack"
+  },
+  "8009": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8009,
+    "key": "energy_info_failed_ack"
+  },
+  "7029": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 7029,
+    "key": "char_gem_instance_apply_succeed_ack"
+  },
+  "7028": {
+    "value": "proto.CharGemInstanceApplyReq",
+    "name": "CharGemInstanceApplyReq",
+    "id": 7028,
+    "key": "char_gem_instance_apply_req"
+  },
+  "7024": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7024,
+    "key": "daily_instance_raid_failed_ack"
+  },
+  "1112": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1112,
+    "key": "fragments_convert_failed_ack"
+  },
+  "1009": {
+    "value": "proto.PlayerHeadIconSetReq",
+    "name": "PlayerHeadIconSetReq",
+    "id": 1009,
+    "key": "player_head_icon_set_req"
+  },
+  "1010": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1010,
+    "key": "player_head_icon_set_succeed_ack"
+  },
+  "1011": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1011,
+    "key": "player_head_icon_set_failed_ack"
+  },
+  "1012": {
+    "value": "proto.Ping",
+    "name": "Ping",
+    "id": 1012,
+    "key": "player_ping_req"
+  },
+  "1013": {
+    "value": "proto.Pong",
+    "name": "Pong",
+    "id": 1013,
+    "key": "player_ping_succeed_ack"
+  },
+  "1014": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1014,
+    "key": "player_ping_failed_ack"
+  },
+  "1015": {
+    "value": "proto.NewbieInfo",
+    "name": "NewbieInfo",
+    "id": 1015,
+    "key": "player_learn_req"
+  },
+  "1016": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1016,
+    "key": "player_learn_succeed_ack"
+  },
+  "1017": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1017,
+    "key": "player_learn_failed_ack"
+  },
+  "1018": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1018,
+    "key": "player_destroy_req"
+  },
+  "6321": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6321,
+    "key": "joint_drill_2_game_over_failed_ack"
+  },
+  "6320": {
+    "value": "proto.JointDrillSettle",
+    "name": "JointDrillSettle",
+    "id": 6320,
+    "key": "joint_drill_2_game_over_succeed_ack"
+  },
+  "6319": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 6319,
+    "key": "joint_drill_2_game_over_req"
+  },
+  "6318": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6318,
+    "key": "joint_drill_2_settle_failed_ack"
+  },
+  "6317": {
+    "value": "proto.JointDrillSettle",
+    "name": "JointDrillSettle",
+    "id": 6317,
+    "key": "joint_drill_2_settle_succeed_ack"
+  },
+  "6316": {
+    "value": "proto.JointDrill2SettleReq",
+    "name": "JointDrill2SettleReq",
+    "id": 6316,
+    "key": "joint_drill_2_settle_req"
+  },
+  "6230": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6230,
+    "key": "joint_drill_quest_reward_receive_failed_ack"
+  },
+  "6229": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 6229,
+    "key": "joint_drill_quest_reward_receive_succeed_ack"
+  },
+  "11101": {
+    "value": "proto.ScoreBossApplyReq",
+    "name": "ScoreBossApplyReq",
+    "id": 11101,
+    "key": "score_boss_apply_req"
+  },
+  "11102": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 11102,
+    "key": "score_boss_apply_succeed_ack"
+  },
+  "11103": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 11103,
+    "key": "score_boss_apply_failed_ack"
+  },
+  "11104": {
+    "value": "proto.ScoreBossSettleReq",
+    "name": "ScoreBossSettleReq",
+    "id": 11104,
+    "key": "score_boss_settle_req"
+  },
+  "7013": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 7013,
+    "key": "plot_reward_receive_req"
+  },
+  "7014": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 7014,
+    "key": "plot_reward_receive_succeed_ack"
+  },
+  "7015": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7015,
+    "key": "plot_reward_receive_failed_ack"
+  },
+  "7016": {
+    "value": "proto.DailyInstanceApplyReq",
+    "name": "DailyInstanceApplyReq",
+    "id": 7016,
+    "key": "daily_instance_apply_req"
+  },
+  "7017": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 7017,
+    "key": "daily_instance_apply_succeed_ack"
+  },
+  "7018": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7018,
+    "key": "daily_instance_apply_failed_ack"
+  },
+  "7019": {
+    "value": "proto.DailyInstanceSettleReq",
+    "name": "DailyInstanceSettleReq",
+    "id": 7019,
+    "key": "daily_instance_settle_req"
+  },
+  "7020": {
+    "value": "proto.DailyInstanceSettleResp",
+    "name": "DailyInstanceSettleResp",
+    "id": 7020,
+    "key": "daily_instance_settle_succeed_ack"
+  },
+  "7021": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7021,
+    "key": "daily_instance_settle_failed_ack"
+  },
+  "7022": {
+    "value": "proto.DailyInstanceRaidReq",
+    "name": "DailyInstanceRaidReq",
+    "id": 7022,
+    "key": "daily_instance_raid_req"
+  },
+  "7023": {
+    "value": "proto.DailyInstanceRaidResp",
+    "name": "DailyInstanceRaidResp",
+    "id": 7023,
+    "key": "daily_instance_raid_succeed_ack"
+  },
+  "6001": {
+    "value": "proto.GachaSpinReq",
+    "name": "GachaSpinReq",
+    "id": 6001,
+    "key": "gacha_spin_req"
+  },
+  "6002": {
+    "value": "proto.GachaSpinResp",
+    "name": "GachaSpinResp",
+    "id": 6002,
+    "key": "gacha_spin_succeed_ack"
+  },
+  "6003": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6003,
+    "key": "gacha_spin_failed_ack"
+  },
+  "6004": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 6004,
+    "key": "gacha_information_req"
+  },
+  "6005": {
+    "value": "proto.GachaInformationResp",
+    "name": "GachaInformationResp",
+    "id": 6005,
+    "key": "gacha_information_succeed_ack"
+  },
+  "6006": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6006,
+    "key": "gacha_information_failed_ack"
+  },
+  "6007": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 6007,
+    "key": "gacha_histories_req"
+  },
+  "6008": {
+    "value": "proto.GachaHistories",
+    "name": "GachaHistories",
+    "id": 6008,
+    "key": "gacha_histories_succeed_ack"
+  },
+  "6009": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6009,
+    "key": "gacha_histories_failed_ack"
+  },
+  "6010": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 6010,
+    "key": "gacha_guarantee_reward_receive_req"
+  },
+  "6011": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 6011,
+    "key": "gacha_guarantee_reward_receive_succeed_ack"
+  },
+  "6012": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6012,
+    "key": "gacha_guarantee_reward_receive_failed_ack"
+  },
+  "6013": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 6013,
+    "key": "gacha_newbie_spin_req"
+  },
+  "6014": {
+    "value": "proto.GachaNewbieSpinResp",
+    "name": "GachaNewbieSpinResp",
+    "id": 6014,
+    "key": "gacha_newbie_spin_succeed_ack"
+  },
+  "6015": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6015,
+    "key": "gacha_newbie_spin_failed_ack"
+  },
+  "6016": {
+    "value": "proto.GachaNewbieSaveReq",
+    "name": "GachaNewbieSaveReq",
+    "id": 6016,
+    "key": "gacha_newbie_save_req"
+  },
+  "6017": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 6017,
+    "key": "gacha_newbie_save_succeed_ack"
+  },
+  "6018": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6018,
+    "key": "gacha_newbie_save_failed_ack"
+  },
+  "6019": {
+    "value": "proto.GachaNewbieObtainReq",
+    "name": "GachaNewbieObtainReq",
+    "id": 6019,
+    "key": "gacha_newbie_obtain_req"
+  },
+  "6020": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 6020,
+    "key": "gacha_newbie_obtain_succeed_ack"
+  },
+  "6021": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6021,
+    "key": "gacha_newbie_obtain_failed_ack"
+  },
+  "6022": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 6022,
+    "key": "gacha_newbie_info_req"
+  },
+  "6023": {
+    "value": "proto.GachaNewbieInfoResp",
+    "name": "GachaNewbieInfoResp",
+    "id": 6023,
+    "key": "gacha_newbie_info_succeed_ack"
+  },
+  "6024": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6024,
+    "key": "gacha_newbie_info_failed_ack"
+  },
+  "6025": {
+    "value": "proto.GachaSpinSyncResp",
+    "name": "GachaSpinSyncResp",
+    "id": 6025,
+    "key": "gacha_spin_sync_ack"
+  },
+  "1113": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1113,
+    "key": "daily_shop_reward_receive_req"
+  },
+  "1218": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1218,
+    "key": "friend_all_agree_failed_ack"
+  },
+  "1220": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1220,
+    "key": "friend_delete_succeed_ack"
+  },
+  "5130": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 5130,
+    "key": "mall_shop_order_failed_ack"
+  },
+  "5129": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 5129,
+    "key": "mall_shop_order_succeed_ack"
+  },
+  "5128": {
+    "value": "proto.MallShopOrderReq",
+    "name": "MallShopOrderReq",
+    "id": 5128,
+    "key": "mall_shop_order_req"
+  },
+  "9101": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 9101,
+    "key": "activity_detail_req"
+  },
+  "5010": {
+    "value": "proto.ResidentShopGetReq",
+    "name": "ResidentShopGetReq",
+    "id": 5010,
+    "key": "resident_shop_get_req"
+  },
+  "5011": {
+    "value": "proto.ResidentShopGetResp",
+    "name": "ResidentShopGetResp",
+    "id": 5011,
+    "key": "resident_shop_get_succeed_ack"
+  },
+  "5012": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 5012,
+    "key": "resident_shop_get_failed_ack"
+  },
+  "5013": {
+    "value": "proto.ResidentShopPurchaseReq",
+    "name": "ResidentShopPurchaseReq",
+    "id": 5013,
+    "key": "resident_shop_purchase_req"
+  },
+  "5014": {
+    "value": "proto.ResidentShopPurchaseResp",
+    "name": "ResidentShopPurchaseResp",
+    "id": 5014,
+    "key": "resident_shop_purchase_succeed_ack"
+  },
+  "5015": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 5015,
+    "key": "resident_shop_purchase_failed_ack"
+  },
+  "9108": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 9108,
+    "key": "activity_periodic_final_reward_receive_succeed_ack"
+  },
+  "9109": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9109,
+    "key": "activity_periodic_final_reward_receive_failed_ack"
+  },
+  "9110": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 9110,
+    "key": "activity_login_reward_receive_req"
+  },
+  "9111": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 9111,
+    "key": "activity_login_reward_receive_succeed_ack"
+  },
+  "9112": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9112,
+    "key": "activity_login_reward_receive_failed_ack"
+  },
+  "9113": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 9113,
+    "key": "activity_tower_defense_story_reward_receive_req"
+  },
+  "9114": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 9114,
+    "key": "activity_tower_defense_story_reward_receive_succeed_ack"
+  },
+  "9115": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9115,
+    "key": "activity_tower_defense_story_reward_receive_failed_ack"
+  },
+  "9116": {
+    "value": "proto.ActivityTowerDefenseQuestReceiveReq",
+    "name": "ActivityTowerDefenseQuestReceiveReq",
+    "id": 9116,
+    "key": "activity_tower_defense_quest_reward_receive_req"
+  },
+  "9117": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 9117,
+    "key": "activity_tower_defense_quest_reward_receive_succeed_ack"
+  },
+  "9118": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9118,
+    "key": "activity_tower_defense_quest_reward_receive_failed_ack"
+  },
+  "9119": {
+    "value": "proto.ActivityTowerDefenseLevelApplyReq",
+    "name": "ActivityTowerDefenseLevelApplyReq",
+    "id": 9119,
+    "key": "activity_tower_defense_level_apply_req"
+  },
+  "9120": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 9120,
+    "key": "activity_tower_defense_level_apply_succeed_ack"
+  },
+  "9121": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9121,
+    "key": "activity_tower_defense_level_apply_failed_ack"
+  },
+  "9122": {
+    "value": "proto.ActivityTowerDefenseLevelSettleReq",
+    "name": "ActivityTowerDefenseLevelSettleReq",
+    "id": 9122,
+    "key": "activity_tower_defense_level_settle_req"
+  },
+  "9123": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 9123,
+    "key": "activity_tower_defense_level_settle_succeed_ack"
+  },
+  "8101": {
+    "value": "proto.Events",
+    "name": "Events",
+    "id": 8101,
+    "key": "client_event_report_req"
+  },
+  "8102": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 8102,
+    "key": "client_event_report_succeed_ack"
+  },
+  "8103": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 8103,
+    "key": "client_event_report_failed_ack"
+  },
+  "9127": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9127,
+    "key": "activity_trekker_versus_apply_failed_ack"
+  },
+  "9128": {
+    "value": "proto.ActivityTrekkerVersusSettleReq",
+    "name": "ActivityTrekkerVersusSettleReq",
+    "id": 9128,
+    "key": "activity_trekker_versus_settle_req"
+  },
+  "9129": {
+    "value": "proto.ActivityTrekkerVersusSettleResp",
+    "name": "ActivityTrekkerVersusSettleResp",
+    "id": 9129,
+    "key": "activity_trekker_versus_settle_succeed_ack"
+  },
+  "9130": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9130,
+    "key": "activity_trekker_versus_settle_failed_ack"
+  },
+  "9131": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 9131,
+    "key": "activity_trekker_versus_reward_receive_req"
+  },
+  "9132": {
+    "value": "proto.ActivityTrekkerVersusRewardReceiveResp",
+    "name": "ActivityTrekkerVersusRewardReceiveResp",
+    "id": 9132,
+    "key": "activity_trekker_versus_reward_receive_succeed_ack"
+  },
+  "9133": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9133,
+    "key": "activity_trekker_versus_reward_receive_failed_ack"
+  },
+  "9134": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 9134,
+    "key": "activity_trekker_versus_idle_refresh_req"
+  },
+  "9135": {
+    "value": "proto.TrekkerVersusShow",
+    "name": "TrekkerVersusShow",
+    "id": 9135,
+    "key": "activity_trekker_versus_idle_refresh_succeed_ack"
+  },
+  "9136": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9136,
+    "key": "activity_trekker_versus_idle_refresh_failed_ack"
+  },
+  "9137": {
+    "value": "proto.UI32",
+    "name": "UI32",
+    "id": 9137,
+    "key": "activity_trekker_versus_idle_reward_receive_req"
+  },
+  "9138": {
+    "value": "proto.ActivityTrekkerVersusIdleRewardReceiveResp",
+    "name": "ActivityTrekkerVersusIdleRewardReceiveResp",
+    "id": 9138,
+    "key": "activity_trekker_versus_idle_reward_receive_succeed_ack"
+  },
+  "9139": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9139,
+    "key": "activity_trekker_versus_idle_reward_receive_failed_ack"
+  },
+  "9140": {
+    "value": "proto.ActivityTrekkerVersusRankBoostReq",
+    "name": "ActivityTrekkerVersusRankBoostReq",
+    "id": 9140,
+    "key": "activity_trekker_versus_rank_boost_req"
+  },
+  "9141": {
+    "value": "proto.ActivityTrekkerVersusRankBoostResp",
+    "name": "ActivityTrekkerVersusRankBoostResp",
+    "id": 9141,
+    "key": "activity_trekker_versus_rank_boost_succeed_ack"
+  },
+  "9142": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9142,
+    "key": "activity_trekker_versus_rank_boost_failed_ack"
+  },
+  "9143": {
+    "value": "proto.ActivityTrekkerVersusScheduleRewardReceiveReq",
+    "name": "ActivityTrekkerVersusScheduleRewardReceiveReq",
+    "id": 9143,
+    "key": "activity_trekker_versus_schedule_reward_receive_req"
+  },
+  "9144": {
+    "value": "proto.ActivityTrekkerVersusScheduleRewardReceiveResp",
+    "name": "ActivityTrekkerVersusScheduleRewardReceiveResp",
+    "id": 9144,
+    "key": "activity_trekker_versus_schedule_reward_receive_succeed_ack"
+  },
+  "9145": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 9145,
+    "key": "activity_trekker_versus_schedule_reward_receive_failed_ack"
+  },
+  "2327": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2327,
+    "key": "char_recruitment_failed_ack"
+  },
+  "7101": {
+    "value": "proto.RegionBossLevelApplyReq",
+    "name": "RegionBossLevelApplyReq",
+    "id": 7101,
+    "key": "region_boss_level_apply_req"
+  },
+  "7102": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 7102,
+    "key": "region_boss_level_apply_succeed_ack"
+  },
+  "7103": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7103,
+    "key": "region_boss_level_apply_failed_ack"
+  },
+  "7104": {
+    "value": "proto.RegionBossLevelSettleReq",
+    "name": "RegionBossLevelSettleReq",
+    "id": 7104,
+    "key": "region_boss_level_settle_req"
+  },
+  "7105": {
+    "value": "proto.RegionBossLevelSettleResp",
+    "name": "RegionBossLevelSettleResp",
+    "id": 7105,
+    "key": "region_boss_level_settle_succeed_ack"
+  },
+  "7106": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7106,
+    "key": "region_boss_level_settle_failed_ack"
+  },
+  "7107": {
+    "value": "proto.RegionBossLevelSweepReq",
+    "name": "RegionBossLevelSweepReq",
+    "id": 7107,
+    "key": "region_boss_level_sweep_req"
+  },
+  "7108": {
+    "value": "proto.RegionBossLevelSweepResp",
+    "name": "RegionBossLevelSweepResp",
+    "id": 7108,
+    "key": "region_boss_level_sweep_succeed_ack"
+  },
+  "7109": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 7109,
+    "key": "region_boss_level_sweep_failed_ack"
+  },
+  "11202": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 11202,
+    "key": "activity_cookie_settle_succeed_ack"
+  },
+  "11203": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 11203,
+    "key": "activity_cookie_settle_failed_ack"
+  },
+  "11204": {
+    "value": "proto.ActivityCookieQuestRewardReceiveReq",
+    "name": "ActivityCookieQuestRewardReceiveReq",
+    "id": 11204,
+    "key": "activity_cookie_quest_reward_receive_req"
+  },
+  "11205": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 11205,
+    "key": "activity_cookie_quest_reward_receive_succeed_ack"
+  },
+  "11206": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 11206,
+    "key": "activity_cookie_quest_reward_receive_failed_ack"
+  },
+  "5116": {
+    "value": "proto.String",
+    "name": "String",
+    "id": 5116,
+    "key": "mall_monthlyCard_order_req"
+  },
+  "2001": {
+    "value": "proto.PlayerFormationReq",
+    "name": "PlayerFormationReq",
+    "id": 2001,
+    "key": "player_formation_req"
+  },
+  "2002": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 2002,
+    "key": "player_formation_succeed_ack"
+  },
+  "2003": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 2003,
+    "key": "player_formation_failed_ack"
+  },
+  "5120": {
+    "value": "proto.MallPackageList",
+    "name": "MallPackageList",
+    "id": 5120,
+    "key": "mall_package_list_succeed_ack"
+  },
+  "5121": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 5121,
+    "key": "mall_package_list_failed_ack"
+  },
+  "5122": {
+    "value": "proto.String",
+    "name": "String",
+    "id": 5122,
+    "key": "mall_package_order_req"
+  },
+  "3309": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 3309,
+    "key": "agent_reward_receive_failed_ack"
+  },
+  "3308": {
+    "value": "proto.AgentRewardReceiveResp",
+    "name": "AgentRewardReceiveResp",
+    "id": 3308,
+    "key": "agent_reward_receive_succeed_ack"
+  },
+  "6101": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 6101,
+    "key": "tower_book_fate_card_detail_req"
+  },
+  "6102": {
+    "value": "proto.TowerBookFateCardDetailResp",
+    "name": "TowerBookFateCardDetailResp",
+    "id": 6102,
+    "key": "tower_book_fate_card_detail_succeed_ack"
+  },
+  "6103": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6103,
+    "key": "tower_book_fate_card_detail_failed_ack"
+  },
+  "6104": {
+    "value": "proto.TowerBookFateCardRewardReq",
+    "name": "TowerBookFateCardRewardReq",
+    "id": 6104,
+    "key": "tower_book_fate_card_reward_receive_req"
+  },
+  "6105": {
+    "value": "proto.ChangeInfo",
+    "name": "ChangeInfo",
+    "id": 6105,
+    "key": "tower_book_fate_card_reward_receive_succeed_ack"
+  },
+  "6106": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 6106,
+    "key": "tower_book_fate_card_reward_receive_failed_ack"
+  },
+  "3305": {
+    "value": "proto.AgentGiveUpResp",
+    "name": "AgentGiveUpResp",
+    "id": 3305,
+    "key": "agent_give_up_succeed_ack"
+  },
+  "3304": {
+    "value": "proto.AgentGiveUpReq",
+    "name": "AgentGiveUpReq",
+    "id": 3304,
+    "key": "agent_give_up_req"
+  },
+  "3303": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 3303,
+    "key": "agent_apply_failed_ack"
+  },
+  "3302": {
+    "value": "proto.AgentApplyResp",
+    "name": "AgentApplyResp",
+    "id": 3302,
+    "key": "agent_apply_succeed_ack"
+  },
+  "3301": {
+    "value": "proto.AgentApplyReq",
+    "name": "AgentApplyReq",
+    "id": 3301,
+    "key": "agent_apply_req"
+  },
+  "5123": {
+    "value": "proto.MallPackageOrder",
+    "name": "MallPackageOrder",
+    "id": 5123,
+    "key": "mall_package_order_succeed_ack"
+  },
+  "5124": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 5124,
+    "key": "mall_package_order_failed_ack"
+  },
+  "5125": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 5125,
+    "key": "mall_shop_list_req"
+  },
+  "5126": {
+    "value": "proto.MallShopProductList",
+    "name": "MallShopProductList",
+    "id": 5126,
+    "key": "mall_shop_list_succeed_ack"
+  },
+  "1001": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1001,
+    "key": "player_data_req"
+  },
+  "1002": {
+    "value": "proto.PlayerInfo",
+    "name": "PlayerInfo",
+    "id": 1002,
+    "key": "player_data_succeed_ack"
+  },
+  "1003": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1003,
+    "key": "player_data_failed_ack"
+  },
+  "1004": {
+    "value": "proto.PlayerReg",
+    "name": "PlayerReg",
+    "id": 1004,
+    "key": "player_reg_req"
+  },
+  "1005": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1005,
+    "key": "player_reg_failed_ack"
+  },
+  "1006": {
+    "value": "proto.PlayerNameEditReq",
+    "name": "PlayerNameEditReq",
+    "id": 1006,
+    "key": "player_name_edit_req"
+  },
+  "1007": {
+    "value": "proto.PlayerNameEditResp",
+    "name": "PlayerNameEditResp",
+    "id": 1007,
+    "key": "player_name_edit_succeed_ack"
+  },
+  "1008": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1008,
+    "key": "player_name_edit_failed_ack"
+  },
+  "5101": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 5101,
+    "key": "mall_gem_list_req"
+  },
+  "5102": {
+    "value": "proto.MallGemList",
+    "name": "MallGemList",
+    "id": 5102,
+    "key": "mall_gem_list_succeed_ack"
+  },
+  "5103": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 5103,
+    "key": "mall_gem_list_failed_ack"
+  },
+  "5104": {
+    "value": "proto.String",
+    "name": "String",
+    "id": 5104,
+    "key": "mall_gem_order_req"
+  },
+  "5105": {
+    "value": "proto.OrderInfo",
+    "name": "OrderInfo",
+    "id": 5105,
+    "key": "mall_gem_order_succeed_ack"
+  },
+  "5106": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 5106,
+    "key": "mall_gem_order_failed_ack"
+  },
+  "5107": {
+    "value": "proto.String",
+    "name": "String",
+    "id": 5107,
+    "key": "mall_order_cancel_req"
+  },
+  "5108": {
+    "value": "proto.String",
+    "name": "String",
+    "id": 5108,
+    "key": "mall_order_cancel_succeed_ack"
+  },
+  "5109": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 5109,
+    "key": "mall_order_cancel_failed_ack"
+  },
+  "5110": {
+    "value": "proto.String",
+    "name": "String",
+    "id": 5110,
+    "key": "mall_order_collect_req"
+  },
+  "5111": {
+    "value": "proto.CollectResp",
+    "name": "CollectResp",
+    "id": 5111,
+    "key": "mall_order_collect_succeed_ack"
+  },
+  "5112": {
+    "value": "proto.CollectResp",
+    "name": "CollectResp",
+    "id": 5112,
+    "key": "mall_order_collect_failed_ack"
+  },
+  "5113": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 5113,
+    "key": "mall_monthlyCard_list_req"
+  },
+  "1022": {
+    "value": "proto.Nil",
+    "name": "Nil",
+    "id": 1022,
+    "key": "player_board_set_succeed_ack"
+  },
+  "1038": {
+    "value": "proto.Error",
+    "name": "Error",
+    "id": 1038,
+    "key": "player_skin_show_failed_ack"
+  }
+}
